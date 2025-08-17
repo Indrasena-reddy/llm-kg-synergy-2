@@ -1,0 +1,162 @@
+# Main Configuration for Medical KG-LLM Fusion System
+
+# Data Configuration
+data:
+  pubmed:
+    abstracts_path: "data/pubmed/abstracts/"
+    max_articles: 10000
+    batch_size: 100
+    preprocess: true
+
+  bioportal:
+    ontologies:
+      - name: "SNOMED_CT"
+        path: "data/bioportal/snomed_ct/"
+        api_key: null # Set in environment variables
+        version: "latest"
+      - name: "RxNorm"
+        path: "data/bioportal/rxnorm/"
+        api_key: null
+        version: "latest"
+      - name: "HPO"
+        path: "data/bioportal/hpo/"
+        api_key: null
+        version: "latest"
+
+  processed:
+    output_path: "data/processed/"
+    embeddings_path: "data/processed/embeddings/"
+    kg_index_path: "data/processed/kg_index/"
+
+# Model Configuration
+models:
+  text_encoder:
+    name: "dmis-lab/biobert-v1.1"
+    max_length: 512
+    batch_size: 16
+    cache_dir: "models/cache/"
+
+  kg_encoder:
+    hidden_dim: 768
+    num_layers: 2
+    dropout: 0.1
+    attention_heads: 8
+
+  medical_llm:
+    name: "microsoft/BioGPT-Large"
+    max_length: 1024
+    generation_config:
+      max_new_tokens: 256
+      temperature: 0.7
+      top_p: 0.9
+      do_sample: true
+
+  embeddings:
+    dimension: 768
+    similarity_metric: "cosine"
+    normalize: true
+
+# RAG Configuration
+rag:
+  text_retrieval:
+    top_k: 10
+    similarity_threshold: 0.7
+    rerank: true
+
+  kg_retrieval:
+    max_hops: 2
+    max_entities: 20
+    relevance_threshold: 0.6
+
+  vector_store:
+    type: "chromadb"
+    persist_directory: "data/vector_store/"
+    collection_name: "medical_abstracts"
+
+# Knowledge Fusion Configuration
+fusion:
+  architecture:
+    fusion_type: "cross_attention" # Options: concatenation, cross_attention, transformer_fusion
+    hidden_dim: 768
+    num_attention_heads: 8
+    num_fusion_layers: 3
+    dropout: 0.1
+
+  training:
+    learning_rate: 2e-5
+    batch_size: 8
+    num_epochs: 10
+    warmup_steps: 500
+    weight_decay: 0.01
+
+  text_kg_alignment:
+    alignment_loss_weight: 0.3
+    contrastive_temperature: 0.07
+    hard_negative_mining: true
+
+# Training Configuration
+training:
+  output_dir: "outputs/"
+  logging_dir: "logs/"
+  save_steps: 500
+  eval_steps: 250
+  logging_steps: 50
+
+  optimization:
+    optimizer: "adamw"
+    scheduler: "linear"
+    gradient_accumulation_steps: 4
+    max_grad_norm: 1.0
+
+  mixed_precision: true
+  dataloader_num_workers: 4
+
+# Evaluation Configuration
+evaluation:
+  metrics:
+    - "bleu"
+    - "rouge"
+    - "bert_score"
+    - "factual_accuracy"
+    - "knowledge_utilization"
+
+  benchmarks:
+    - "bioasq"
+    - "pubmedqa"
+    - "medical_qa_custom"
+
+  output_analysis:
+    save_predictions: true
+    save_attention_maps: true
+    error_analysis: true
+
+# Logging Configuration
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  handlers:
+    - type: "file"
+      filename: "logs/system.log"
+    - type: "console"
+
+  wandb:
+    enabled: true
+    project: "medical-kg-llm-fusion"
+    entity: null # Set your wandb username
+
+# System Configuration
+system:
+  device: "auto" # auto, cpu, cuda, mps
+  num_workers: 4
+  seed: 42
+  deterministic: true
+
+  cache:
+    enabled: true
+    max_size: "10GB"
+    directory: "cache/"
+
+  checkpointing:
+    enabled: true
+    save_top_k: 3
+    monitor: "val_loss"
