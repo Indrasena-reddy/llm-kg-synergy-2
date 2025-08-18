@@ -1,0 +1,34 @@
+[
+    {
+        "pmid": "12345",
+        "title": "Diabetes Management and Glucose Control",
+        "abstract": "Type 2 diabetes mellitus is characterized by insulin resistance and progressive beta-cell dysfunction. Effective management requires lifestyle modifications including diet and exercise, along with pharmacological interventions such as metformin, insulin, and newer glucose-lowering agents. Regular monitoring of HbA1c levels is essential for optimal glycemic control.",
+        "mesh_terms": [
+            "Diabetes Mellitus",
+            "Insulin Resistance",
+            "Glucose Control"
+        ],
+        "keywords": [
+            "diabetes",
+            "insulin",
+            "glucose",
+            "management"
+        ]
+    },
+    {
+        "pmid": "12346",
+        "title": "Hypertension Treatment Guidelines",
+        "abstract": "Hypertension affects millions worldwide and is a major risk factor for cardiovascular disease. First-line treatments include ACE inhibitors, ARBs, calcium channel blockers, and thiazide diuretics. Lifestyle modifications such as sodium restriction, weight loss, and regular exercise are equally important in blood pressure management.",
+        "mesh_terms": [
+            "Hypertension",
+            "Blood Pressure",
+            "Cardiovascular Disease"
+        ],
+        "keywords": [
+            "hypertension",
+            "blood pressure",
+            "ACE inhibitors",
+            "treatment"
+        ]
+    }
+]

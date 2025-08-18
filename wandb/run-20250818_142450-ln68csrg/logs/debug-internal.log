@@ -1,0 +1,16 @@
+{"time":"2025-08-18T14:24:52.0128526+02:00","level":"INFO","msg":"stream: starting","core version":"0.21.1"}
+{"time":"2025-08-18T14:24:53.4767265+02:00","level":"INFO","msg":"stream: created new stream","id":"ln68csrg"}
+{"time":"2025-08-18T14:24:53.4767265+02:00","level":"INFO","msg":"stream: started","id":"ln68csrg"}
+{"time":"2025-08-18T14:24:53.4772887+02:00","level":"INFO","msg":"writer: started","stream_id":"ln68csrg"}
+{"time":"2025-08-18T14:24:53.4774336+02:00","level":"INFO","msg":"handler: started","stream_id":"ln68csrg"}
+{"time":"2025-08-18T14:24:53.4774336+02:00","level":"INFO","msg":"sender: started","stream_id":"ln68csrg"}
+{"time":"2025-08-18T14:24:53.6520595+02:00","level":"ERROR","msg":"HTTP error","status":401,"method":"POST","url":"https://api.wandb.ai/graphql"}
+{"time":"2025-08-18T14:24:53.6526983+02:00","level":"ERROR","msg":"runupserter: failed to init run","error":"returned error 401: {\"data\":{\"upsertBucket\":null},\"errors\":[{\"message\":\"user is not logged in\",\"path\":[\"upsertBucket\"],\"extensions\":{\"code\":\"PERMISSION_ERROR\"}}]}"}
+{"time":"2025-08-18T14:25:05.7571765+02:00","level":"INFO","msg":"stream: closing","id":"ln68csrg"}
+{"time":"2025-08-18T14:25:05.7616838+02:00","level":"ERROR","msg":"sender: uploadConfigFile: stream: no run"}
+{"time":"2025-08-18T14:25:05.9553428+02:00","level":"ERROR","msg":"HTTP error","status":404,"method":"POST","url":"https://api.wandb.ai/graphql"}
+{"time":"2025-08-18T14:25:05.9553428+02:00","level":"ERROR","msg":"runfiles: CreateRunFiles returned error: returned error 404: {\"data\":{\"createRunFiles\":null},\"errors\":[{\"message\":\"entity your_username not found during createRunFiles\",\"path\":[\"createRunFiles\"]}]}"}
+{"time":"2025-08-18T14:25:05.9596163+02:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-08-18T14:25:05.9596163+02:00","level":"INFO","msg":"handler: closed","stream_id":"ln68csrg"}
+{"time":"2025-08-18T14:25:05.9604123+02:00","level":"INFO","msg":"sender: closed","stream_id":"ln68csrg"}
+{"time":"2025-08-18T14:25:05.9610123+02:00","level":"INFO","msg":"stream: closed","id":"ln68csrg"}

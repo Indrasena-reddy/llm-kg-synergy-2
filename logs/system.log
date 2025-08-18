@@ -1,2 +1,280 @@
 2025-08-16 18:48:56 | INFO     | utils.logging_setup:setup_logging:87 - Logging setup complete - Level: INFO
 2025-08-17 11:11:42 | INFO     | utils.logging_setup:setup_logging:98 - Logging setup complete - Level: INFO
+2025-08-17 18:27:49 | WARNING  | utils.logging_setup:setup_logging:96 - Failed to initialize W&B: Error uploading run: returned error 401: {"data":{"upsertBucket":null},"errors":[{"message":"user is not logged in","path":["upsertBucket"],"extensions":{"code":"PERMISSION_ERROR"}}]}
+2025-08-17 18:27:49 | INFO     | utils.logging_setup:setup_logging:98 - Logging setup complete - Level: INFO
+2025-08-17 18:27:50 | INFO     | retrieval.text_retrieval:__init__:55 - Loading embedding model: dmis-lab/biobert-v1.1
+2025-08-17 18:27:50 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-17 18:27:50 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: dmis-lab/biobert-v1.1
+2025-08-17 18:27:50 | WARNING  | sentence_transformers.SentenceTransformer:_load_auto_model:2046 - No sentence-transformers model found with name dmis-lab/biobert-v1.1. Creating a new one with mean pooling.
+2025-08-17 18:28:09 | INFO     | retrieval.text_retrieval:__init__:60 - Embedding dimension: 768
+2025-08-17 18:28:09 | INFO     | retrieval.text_retrieval:__init__:121 - Created new collection: medical_abstracts
+2025-08-17 18:28:09 | WARNING  | retrieval.kg_retrieval:__init__:78 - Scientific spaCy model not found, using standard model
+2025-08-17 18:28:10 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-17 18:28:10 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: dmis-lab/biobert-v1.1
+2025-08-17 18:28:10 | WARNING  | sentence_transformers.SentenceTransformer:_load_auto_model:2046 - No sentence-transformers model found with name dmis-lab/biobert-v1.1. Creating a new one with mean pooling.
+2025-08-17 18:28:13 | INFO     | retrieval.kg_retrieval:_build_entity_embeddings:114 - Building entity embeddings for similarity matching
+2025-08-17 18:28:16 | WARNING  | retrieval.kg_retrieval:__init__:78 - Scientific spaCy model not found, using standard model
+2025-08-17 18:28:17 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-17 18:28:17 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: dmis-lab/biobert-v1.1
+2025-08-17 18:28:17 | WARNING  | sentence_transformers.SentenceTransformer:_load_auto_model:2046 - No sentence-transformers model found with name dmis-lab/biobert-v1.1. Creating a new one with mean pooling.
+2025-08-17 18:28:20 | INFO     | retrieval.kg_retrieval:_build_entity_embeddings:114 - Building entity embeddings for similarity matching
+2025-08-17 18:28:23 | WARNING  | data_processing.bioportal_processor:load_entities:537 - No saved entities found for SNOMEDCT
+2025-08-17 18:28:23 | INFO     | retrieval.kg_retrieval:_build_kg_graph:411 - Added 0 entities from SNOMEDCT
+2025-08-17 18:28:23 | WARNING  | data_processing.bioportal_processor:load_entities:537 - No saved entities found for RXNORM
+2025-08-17 18:28:23 | INFO     | retrieval.kg_retrieval:_build_kg_graph:411 - Added 0 entities from RXNORM
+2025-08-17 18:28:23 | WARNING  | data_processing.bioportal_processor:load_entities:537 - No saved entities found for HP
+2025-08-17 18:28:23 | INFO     | retrieval.kg_retrieval:_build_kg_graph:411 - Added 0 entities from HP
+2025-08-17 18:28:23 | INFO     | retrieval.kg_retrieval:_build_kg_graph:416 - Built KG graph with 0 nodes and 0 edges
+2025-08-17 18:28:23 | INFO     | retrieval.kg_retrieval:retrieve:619 - Retrieving KG information for query: What is diabetes?...
+2025-08-17 18:28:25 | INFO     | retrieval.kg_retrieval:retrieve:619 - Retrieving KG information for query: What is diabetes?...
+2025-08-17 18:28:26 | INFO     | retrieval.text_retrieval:__init__:55 - Loading embedding model: dmis-lab/biobert-v1.1
+2025-08-17 18:28:26 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-17 18:28:26 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: dmis-lab/biobert-v1.1
+2025-08-17 18:28:26 | WARNING  | sentence_transformers.SentenceTransformer:_load_auto_model:2046 - No sentence-transformers model found with name dmis-lab/biobert-v1.1. Creating a new one with mean pooling.
+2025-08-17 18:28:29 | INFO     | retrieval.text_retrieval:__init__:60 - Embedding dimension: 768
+2025-08-17 18:28:29 | INFO     | retrieval.text_retrieval:encode_texts:75 - Encoding 5 texts with batch size 16
+2025-08-17 18:28:32 | ERROR    | models.medical_llm:_load_base_model:69 - Error loading base model: You need to install sacremoses to use BioGptTokenizer. See https://pypi.org/project/sacremoses/ for installation.
+2025-08-17 22:20:14 | WARNING  | utils.logging_setup:setup_logging:96 - Failed to initialize W&B: Error uploading run: returned error 401: {"data":{"upsertBucket":null},"errors":[{"message":"user is not logged in","path":["upsertBucket"],"extensions":{"code":"PERMISSION_ERROR"}}]}
+2025-08-17 22:20:14 | INFO     | utils.logging_setup:setup_logging:98 - Logging setup complete - Level: INFO
+2025-08-17 22:20:14 | INFO     | retrieval.text_retrieval:__init__:55 - Loading embedding model: dmis-lab/biobert-v1.1
+2025-08-17 22:20:14 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-17 22:20:14 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: dmis-lab/biobert-v1.1
+2025-08-17 22:20:14 | WARNING  | sentence_transformers.SentenceTransformer:_load_auto_model:2046 - No sentence-transformers model found with name dmis-lab/biobert-v1.1. Creating a new one with mean pooling.
+2025-08-17 22:20:16 | INFO     | retrieval.text_retrieval:__init__:60 - Embedding dimension: 768
+2025-08-17 22:20:16 | INFO     | retrieval.text_retrieval:__init__:116 - Loaded existing collection: medical_abstracts
+2025-08-17 22:20:16 | WARNING  | retrieval.kg_retrieval:__init__:78 - Scientific spaCy model not found, using standard model
+2025-08-17 22:20:16 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-17 22:20:16 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: dmis-lab/biobert-v1.1
+2025-08-17 22:20:16 | WARNING  | sentence_transformers.SentenceTransformer:_load_auto_model:2046 - No sentence-transformers model found with name dmis-lab/biobert-v1.1. Creating a new one with mean pooling.
+2025-08-17 22:20:18 | INFO     | retrieval.kg_retrieval:_build_entity_embeddings:114 - Building entity embeddings for similarity matching
+2025-08-17 22:20:19 | WARNING  | retrieval.kg_retrieval:__init__:78 - Scientific spaCy model not found, using standard model
+2025-08-17 22:20:19 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-17 22:20:19 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: dmis-lab/biobert-v1.1
+2025-08-17 22:20:19 | WARNING  | sentence_transformers.SentenceTransformer:_load_auto_model:2046 - No sentence-transformers model found with name dmis-lab/biobert-v1.1. Creating a new one with mean pooling.
+2025-08-17 22:20:20 | INFO     | retrieval.kg_retrieval:_build_entity_embeddings:114 - Building entity embeddings for similarity matching
+2025-08-17 22:20:21 | WARNING  | data_processing.bioportal_processor:load_entities:537 - No saved entities found for SNOMEDCT
+2025-08-17 22:20:21 | INFO     | retrieval.kg_retrieval:_build_kg_graph:411 - Added 0 entities from SNOMEDCT
+2025-08-17 22:20:21 | WARNING  | data_processing.bioportal_processor:load_entities:537 - No saved entities found for RXNORM
+2025-08-17 22:20:21 | INFO     | retrieval.kg_retrieval:_build_kg_graph:411 - Added 0 entities from RXNORM
+2025-08-17 22:20:21 | WARNING  | data_processing.bioportal_processor:load_entities:537 - No saved entities found for HP
+2025-08-17 22:20:21 | INFO     | retrieval.kg_retrieval:_build_kg_graph:411 - Added 0 entities from HP
+2025-08-17 22:20:21 | INFO     | retrieval.kg_retrieval:_build_kg_graph:416 - Built KG graph with 0 nodes and 0 edges
+2025-08-17 22:20:21 | INFO     | retrieval.kg_retrieval:retrieve:619 - Retrieving KG information for query: What is diabetes?...
+2025-08-17 22:20:22 | INFO     | retrieval.kg_retrieval:retrieve:619 - Retrieving KG information for query: What is diabetes?...
+2025-08-17 22:20:22 | INFO     | retrieval.text_retrieval:__init__:55 - Loading embedding model: dmis-lab/biobert-v1.1
+2025-08-17 22:20:22 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-17 22:20:22 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: dmis-lab/biobert-v1.1
+2025-08-17 22:20:22 | WARNING  | sentence_transformers.SentenceTransformer:_load_auto_model:2046 - No sentence-transformers model found with name dmis-lab/biobert-v1.1. Creating a new one with mean pooling.
+2025-08-17 22:20:24 | INFO     | retrieval.text_retrieval:__init__:60 - Embedding dimension: 768
+2025-08-17 22:20:24 | INFO     | retrieval.text_retrieval:encode_texts:75 - Encoding 5 texts with batch size 16
+2025-08-17 22:20:26 | WARNING  | huggingface_hub.file_download:_download_to_tmp_and_move:1732 - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-08-17 22:23:50 | WARNING  | huggingface_hub.file_download:_download_to_tmp_and_move:1732 - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-08-17 22:23:51 | INFO     | models.medical_llm:__init__:49 - Initialized KnowledgeEnhancedBioLLM with microsoft/BioGPT-Large
+2025-08-17 22:23:51 | INFO     | models.medical_llm:__init__:667 - Initialized MedicalLLMPipeline with attention_fusion
+2025-08-17 22:23:51 | INFO     | retrieval.kg_retrieval:retrieve:619 - Retrieving KG information for query: What is diabetes?...
+2025-08-17 22:23:52 | INFO     | retrieval.text_retrieval:__init__:55 - Loading embedding model: dmis-lab/biobert-v1.1
+2025-08-17 22:23:52 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-17 22:23:52 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: dmis-lab/biobert-v1.1
+2025-08-17 22:23:52 | WARNING  | sentence_transformers.SentenceTransformer:_load_auto_model:2046 - No sentence-transformers model found with name dmis-lab/biobert-v1.1. Creating a new one with mean pooling.
+2025-08-17 22:23:53 | INFO     | retrieval.text_retrieval:__init__:60 - Embedding dimension: 768
+2025-08-17 22:23:53 | INFO     | retrieval.text_retrieval:encode_texts:75 - Encoding 5 texts with batch size 16
+2025-08-17 22:38:44 | WARNING  | utils.logging_setup:setup_logging:96 - Failed to initialize W&B: Error uploading run: returned error 401: {"data":{"upsertBucket":null},"errors":[{"message":"user is not logged in","path":["upsertBucket"],"extensions":{"code":"PERMISSION_ERROR"}}]}
+2025-08-17 22:38:44 | INFO     | utils.logging_setup:setup_logging:98 - Logging setup complete - Level: INFO
+2025-08-17 22:38:44 | INFO     | retrieval.text_retrieval:__init__:55 - Loading embedding model: dmis-lab/biobert-v1.1
+2025-08-17 22:38:44 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-17 22:38:44 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: dmis-lab/biobert-v1.1
+2025-08-17 22:38:44 | WARNING  | sentence_transformers.SentenceTransformer:_load_auto_model:2046 - No sentence-transformers model found with name dmis-lab/biobert-v1.1. Creating a new one with mean pooling.
+2025-08-17 22:38:46 | INFO     | retrieval.text_retrieval:__init__:60 - Embedding dimension: 768
+2025-08-17 22:38:46 | INFO     | retrieval.text_retrieval:__init__:116 - Loaded existing collection: medical_abstracts
+2025-08-17 22:38:46 | WARNING  | retrieval.kg_retrieval:__init__:78 - Scientific spaCy model not found, using standard model
+2025-08-17 22:38:46 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-17 22:38:46 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: dmis-lab/biobert-v1.1
+2025-08-17 22:38:46 | WARNING  | sentence_transformers.SentenceTransformer:_load_auto_model:2046 - No sentence-transformers model found with name dmis-lab/biobert-v1.1. Creating a new one with mean pooling.
+2025-08-17 22:38:50 | INFO     | retrieval.kg_retrieval:_build_entity_embeddings:114 - Building entity embeddings for similarity matching
+2025-08-17 22:38:56 | WARNING  | retrieval.kg_retrieval:__init__:78 - Scientific spaCy model not found, using standard model
+2025-08-17 22:38:58 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-17 22:38:58 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: dmis-lab/biobert-v1.1
+2025-08-17 22:38:58 | WARNING  | sentence_transformers.SentenceTransformer:_load_auto_model:2046 - No sentence-transformers model found with name dmis-lab/biobert-v1.1. Creating a new one with mean pooling.
+2025-08-17 22:39:02 | INFO     | retrieval.kg_retrieval:_build_entity_embeddings:114 - Building entity embeddings for similarity matching
+2025-08-17 22:39:08 | WARNING  | data_processing.bioportal_processor:load_entities:537 - No saved entities found for SNOMEDCT
+2025-08-17 22:39:08 | INFO     | retrieval.kg_retrieval:_build_kg_graph:411 - Added 0 entities from SNOMEDCT
+2025-08-17 22:39:08 | WARNING  | data_processing.bioportal_processor:load_entities:537 - No saved entities found for RXNORM
+2025-08-17 22:39:08 | INFO     | retrieval.kg_retrieval:_build_kg_graph:411 - Added 0 entities from RXNORM
+2025-08-17 22:39:08 | WARNING  | data_processing.bioportal_processor:load_entities:537 - No saved entities found for HP
+2025-08-17 22:39:08 | INFO     | retrieval.kg_retrieval:_build_kg_graph:411 - Added 0 entities from HP
+2025-08-17 22:39:08 | INFO     | retrieval.kg_retrieval:_build_kg_graph:416 - Built KG graph with 0 nodes and 0 edges
+2025-08-17 22:39:08 | INFO     | retrieval.kg_retrieval:retrieve:619 - Retrieving KG information for query: What is diabetes?...
+2025-08-17 22:39:11 | INFO     | retrieval.kg_retrieval:retrieve:619 - Retrieving KG information for query: What is diabetes?...
+2025-08-17 22:39:13 | INFO     | retrieval.text_retrieval:__init__:55 - Loading embedding model: dmis-lab/biobert-v1.1
+2025-08-17 22:39:13 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-17 22:39:13 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: dmis-lab/biobert-v1.1
+2025-08-17 22:39:13 | WARNING  | sentence_transformers.SentenceTransformer:_load_auto_model:2046 - No sentence-transformers model found with name dmis-lab/biobert-v1.1. Creating a new one with mean pooling.
+2025-08-17 22:39:16 | INFO     | retrieval.text_retrieval:__init__:60 - Embedding dimension: 768
+2025-08-17 22:39:16 | INFO     | retrieval.text_retrieval:encode_texts:75 - Encoding 5 texts with batch size 16
+2025-08-17 22:39:27 | INFO     | models.medical_llm:__init__:50 - Initialized KnowledgeEnhancedBioLLM with microsoft/BioGPT-Large
+2025-08-17 22:39:27 | INFO     | models.medical_llm:__init__:668 - Initialized MedicalLLMPipeline with attention_fusion
+2025-08-17 22:39:28 | INFO     | retrieval.kg_retrieval:retrieve:619 - Retrieving KG information for query: What is diabetes?...
+2025-08-17 22:39:29 | INFO     | retrieval.text_retrieval:__init__:55 - Loading embedding model: dmis-lab/biobert-v1.1
+2025-08-17 22:39:29 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-17 22:39:29 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: dmis-lab/biobert-v1.1
+2025-08-17 22:39:29 | WARNING  | sentence_transformers.SentenceTransformer:_load_auto_model:2046 - No sentence-transformers model found with name dmis-lab/biobert-v1.1. Creating a new one with mean pooling.
+2025-08-17 22:39:32 | INFO     | retrieval.text_retrieval:__init__:60 - Embedding dimension: 768
+2025-08-17 22:39:32 | INFO     | retrieval.text_retrieval:encode_texts:75 - Encoding 5 texts with batch size 16
+2025-08-17 22:52:31 | INFO     | utils.logging_setup:setup_logging:98 - Logging setup complete - Level: INFO
+2025-08-17 22:52:31 | INFO     | medical_llm_fixed:__init__:49 - Using DistilGPT-2 instead of BioGPT for compatibility
+2025-08-17 22:52:32 | INFO     | medical_llm_fixed:__init__:58 - Initialized KnowledgeEnhancedBioLLM with distilgpt2
+2025-08-17 22:52:32 | INFO     | medical_llm_fixed:__init__:321 - Initialized MedicalLLMPipeline with attention_fusion
+2025-08-17 22:57:19 | INFO     | utils.logging_setup:setup_logging:98 - Logging setup complete - Level: INFO
+2025-08-17 22:57:19 | INFO     | medical_llm_fixed:__init__:49 - Using DistilGPT-2 instead of BioGPT for compatibility
+2025-08-17 22:57:21 | INFO     | medical_llm_fixed:__init__:58 - Initialized KnowledgeEnhancedBioLLM with distilgpt2
+2025-08-17 22:57:21 | INFO     | medical_llm_fixed:__init__:321 - Initialized MedicalLLMPipeline with attention_fusion
+2025-08-17 22:58:38 | INFO     | utils.logging_setup:setup_logging:98 - Logging setup complete - Level: INFO
+2025-08-17 22:58:38 | INFO     | medical_llm_fixed:__init__:49 - Using DistilGPT-2 instead of BioGPT for compatibility
+2025-08-17 22:58:39 | INFO     | medical_llm_fixed:__init__:58 - Initialized KnowledgeEnhancedBioLLM with distilgpt2
+2025-08-17 22:58:39 | INFO     | medical_llm_fixed:__init__:321 - Initialized MedicalLLMPipeline with attention_fusion
+2025-08-18 12:45:13 | WARNING  | utils.logging_setup:setup_logging:96 - Failed to initialize W&B: Error uploading run: returned error 401: {"data":{"upsertBucket":null},"errors":[{"message":"user is not logged in","path":["upsertBucket"],"extensions":{"code":"PERMISSION_ERROR"}}]}
+2025-08-18 12:45:13 | INFO     | utils.logging_setup:setup_logging:98 - Logging setup complete - Level: INFO
+2025-08-18 12:45:13 | WARNING  | data_processing.pubmed_processor:__init__:69 - Scientific spaCy model not found, using standard model
+2025-08-18 12:45:14 | INFO     | retrieval.text_retrieval:__init__:55 - Loading embedding model: dmis-lab/biobert-v1.1
+2025-08-18 12:45:14 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-18 12:45:14 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: dmis-lab/biobert-v1.1
+2025-08-18 12:45:14 | WARNING  | sentence_transformers.SentenceTransformer:_load_auto_model:2046 - No sentence-transformers model found with name dmis-lab/biobert-v1.1. Creating a new one with mean pooling.
+2025-08-18 12:45:16 | INFO     | retrieval.text_retrieval:__init__:60 - Embedding dimension: 768
+2025-08-18 12:45:16 | INFO     | retrieval.text_retrieval:__init__:116 - Loaded existing collection: medical_abstracts
+2025-08-18 12:45:16 | WARNING  | retrieval.kg_retrieval:__init__:78 - Scientific spaCy model not found, using standard model
+2025-08-18 12:45:16 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-18 12:45:16 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: dmis-lab/biobert-v1.1
+2025-08-18 12:45:17 | WARNING  | sentence_transformers.SentenceTransformer:_load_auto_model:2046 - No sentence-transformers model found with name dmis-lab/biobert-v1.1. Creating a new one with mean pooling.
+2025-08-18 12:45:18 | INFO     | retrieval.kg_retrieval:_build_entity_embeddings:114 - Building entity embeddings for similarity matching
+2025-08-18 12:45:18 | WARNING  | retrieval.kg_retrieval:__init__:78 - Scientific spaCy model not found, using standard model
+2025-08-18 12:45:19 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-18 12:45:19 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: dmis-lab/biobert-v1.1
+2025-08-18 12:45:19 | WARNING  | sentence_transformers.SentenceTransformer:_load_auto_model:2046 - No sentence-transformers model found with name dmis-lab/biobert-v1.1. Creating a new one with mean pooling.
+2025-08-18 12:45:20 | INFO     | retrieval.kg_retrieval:_build_entity_embeddings:114 - Building entity embeddings for similarity matching
+2025-08-18 12:45:21 | WARNING  | data_processing.bioportal_processor:load_entities:537 - No saved entities found for SNOMEDCT
+2025-08-18 12:45:21 | INFO     | retrieval.kg_retrieval:_build_kg_graph:411 - Added 0 entities from SNOMEDCT
+2025-08-18 12:45:21 | WARNING  | data_processing.bioportal_processor:load_entities:537 - No saved entities found for RXNORM
+2025-08-18 12:45:21 | INFO     | retrieval.kg_retrieval:_build_kg_graph:411 - Added 0 entities from RXNORM
+2025-08-18 12:45:21 | WARNING  | data_processing.bioportal_processor:load_entities:537 - No saved entities found for HP
+2025-08-18 12:45:21 | INFO     | retrieval.kg_retrieval:_build_kg_graph:411 - Added 0 entities from HP
+2025-08-18 12:45:21 | INFO     | retrieval.kg_retrieval:_build_kg_graph:416 - Built KG graph with 0 nodes and 0 edges
+2025-08-18 12:45:26 | INFO     | models.medical_llm:__init__:50 - Initialized KnowledgeEnhancedBioLLM with microsoft/BioGPT-Large
+2025-08-18 12:45:26 | INFO     | models.medical_llm:__init__:668 - Initialized MedicalLLMPipeline with attention_fusion
+2025-08-18 12:46:10 | WARNING  | utils.logging_setup:setup_logging:96 - Failed to initialize W&B: Error uploading run: returned error 401: {"data":{"upsertBucket":null},"errors":[{"message":"user is not logged in","path":["upsertBucket"],"extensions":{"code":"PERMISSION_ERROR"}}]}
+2025-08-18 12:46:10 | INFO     | utils.logging_setup:setup_logging:98 - Logging setup complete - Level: INFO
+2025-08-18 12:46:10 | INFO     | retrieval.text_retrieval:__init__:55 - Loading embedding model: dmis-lab/biobert-v1.1
+2025-08-18 12:46:10 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-18 12:46:10 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: dmis-lab/biobert-v1.1
+2025-08-18 12:46:10 | WARNING  | sentence_transformers.SentenceTransformer:_load_auto_model:2046 - No sentence-transformers model found with name dmis-lab/biobert-v1.1. Creating a new one with mean pooling.
+2025-08-18 12:46:12 | INFO     | retrieval.text_retrieval:__init__:60 - Embedding dimension: 768
+2025-08-18 12:46:12 | INFO     | retrieval.text_retrieval:__init__:116 - Loaded existing collection: medical_abstracts
+2025-08-18 12:46:12 | WARNING  | retrieval.kg_retrieval:__init__:78 - Scientific spaCy model not found, using standard model
+2025-08-18 12:46:12 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-18 12:46:12 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: dmis-lab/biobert-v1.1
+2025-08-18 12:46:12 | WARNING  | sentence_transformers.SentenceTransformer:_load_auto_model:2046 - No sentence-transformers model found with name dmis-lab/biobert-v1.1. Creating a new one with mean pooling.
+2025-08-18 12:46:14 | INFO     | retrieval.kg_retrieval:_build_entity_embeddings:114 - Building entity embeddings for similarity matching
+2025-08-18 12:46:14 | WARNING  | retrieval.kg_retrieval:__init__:78 - Scientific spaCy model not found, using standard model
+2025-08-18 12:46:15 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-18 12:46:15 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: dmis-lab/biobert-v1.1
+2025-08-18 12:46:15 | WARNING  | sentence_transformers.SentenceTransformer:_load_auto_model:2046 - No sentence-transformers model found with name dmis-lab/biobert-v1.1. Creating a new one with mean pooling.
+2025-08-18 12:46:17 | INFO     | retrieval.kg_retrieval:_build_entity_embeddings:114 - Building entity embeddings for similarity matching
+2025-08-18 12:46:19 | WARNING  | data_processing.bioportal_processor:load_entities:537 - No saved entities found for SNOMEDCT
+2025-08-18 12:46:19 | INFO     | retrieval.kg_retrieval:_build_kg_graph:411 - Added 0 entities from SNOMEDCT
+2025-08-18 12:46:19 | WARNING  | data_processing.bioportal_processor:load_entities:537 - No saved entities found for RXNORM
+2025-08-18 12:46:19 | INFO     | retrieval.kg_retrieval:_build_kg_graph:411 - Added 0 entities from RXNORM
+2025-08-18 12:46:19 | WARNING  | data_processing.bioportal_processor:load_entities:537 - No saved entities found for HP
+2025-08-18 12:46:19 | INFO     | retrieval.kg_retrieval:_build_kg_graph:411 - Added 0 entities from HP
+2025-08-18 12:46:19 | INFO     | retrieval.kg_retrieval:_build_kg_graph:416 - Built KG graph with 0 nodes and 0 edges
+2025-08-18 12:46:20 | INFO     | retrieval.kg_retrieval:retrieve:619 - Retrieving KG information for query: What are the symptoms of Type 2 diabetes?...
+2025-08-18 12:46:22 | INFO     | retrieval.kg_retrieval:retrieve:619 - Retrieving KG information for query: What are the symptoms of Type 2 diabetes?...
+2025-08-18 12:46:22 | INFO     | retrieval.text_retrieval:__init__:55 - Loading embedding model: dmis-lab/biobert-v1.1
+2025-08-18 12:46:22 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-18 12:46:22 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: dmis-lab/biobert-v1.1
+2025-08-18 12:46:23 | WARNING  | sentence_transformers.SentenceTransformer:_load_auto_model:2046 - No sentence-transformers model found with name dmis-lab/biobert-v1.1. Creating a new one with mean pooling.
+2025-08-18 12:46:25 | INFO     | retrieval.text_retrieval:__init__:60 - Embedding dimension: 768
+2025-08-18 12:46:25 | INFO     | retrieval.text_retrieval:encode_texts:75 - Encoding 5 texts with batch size 16
+2025-08-18 12:46:31 | INFO     | models.medical_llm:__init__:50 - Initialized KnowledgeEnhancedBioLLM with microsoft/BioGPT-Large
+2025-08-18 12:46:31 | INFO     | models.medical_llm:__init__:668 - Initialized MedicalLLMPipeline with attention_fusion
+2025-08-18 12:46:31 | INFO     | retrieval.kg_retrieval:retrieve:619 - Retrieving KG information for query: What are the symptoms of Type 2 diabetes?...
+2025-08-18 12:46:32 | INFO     | retrieval.text_retrieval:__init__:55 - Loading embedding model: dmis-lab/biobert-v1.1
+2025-08-18 12:46:32 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-18 12:46:32 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: dmis-lab/biobert-v1.1
+2025-08-18 12:46:32 | WARNING  | sentence_transformers.SentenceTransformer:_load_auto_model:2046 - No sentence-transformers model found with name dmis-lab/biobert-v1.1. Creating a new one with mean pooling.
+2025-08-18 12:46:34 | INFO     | retrieval.text_retrieval:__init__:60 - Embedding dimension: 768
+2025-08-18 12:46:34 | INFO     | retrieval.text_retrieval:encode_texts:75 - Encoding 5 texts with batch size 16
+2025-08-18 13:46:51 | WARNING  | utils.logging_setup:setup_logging:96 - Failed to initialize W&B: Error uploading run: returned error 401: {"data":{"upsertBucket":null},"errors":[{"message":"user is not logged in","path":["upsertBucket"],"extensions":{"code":"PERMISSION_ERROR"}}]}
+2025-08-18 13:46:51 | INFO     | utils.logging_setup:setup_logging:98 - Logging setup complete - Level: INFO
+2025-08-18 13:46:51 | INFO     | retrieval.text_retrieval:__init__:55 - Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-08-18 13:46:51 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-18 13:46:51 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-18 13:46:53 | INFO     | retrieval.text_retrieval:__init__:60 - Embedding dimension: 384
+2025-08-18 13:46:53 | INFO     | retrieval.text_retrieval:__init__:116 - Loaded existing collection: medical_abstracts
+2025-08-18 13:46:53 | WARNING  | retrieval.kg_retrieval:__init__:78 - Scientific spaCy model not found, using standard model
+2025-08-18 13:46:53 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-18 13:46:53 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-18 13:46:55 | INFO     | retrieval.kg_retrieval:_build_entity_embeddings:114 - Building entity embeddings for similarity matching
+2025-08-18 13:46:56 | WARNING  | retrieval.kg_retrieval:__init__:78 - Scientific spaCy model not found, using standard model
+2025-08-18 13:46:56 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-18 13:46:56 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-18 13:46:58 | INFO     | retrieval.kg_retrieval:_build_entity_embeddings:114 - Building entity embeddings for similarity matching
+2025-08-18 13:46:58 | INFO     | data_processing.bioportal_processor:load_entities:549 - Loaded 0 entities from data\processed\bioportal\snomedct_entities.json
+2025-08-18 13:46:58 | INFO     | retrieval.kg_retrieval:_build_kg_graph:411 - Added 0 entities from SNOMEDCT
+2025-08-18 13:46:58 | INFO     | data_processing.bioportal_processor:load_entities:549 - Loaded 15 entities from data\processed\bioportal\rxnorm_entities.json
+2025-08-18 13:46:58 | INFO     | retrieval.kg_retrieval:_build_kg_graph:411 - Added 15 entities from RXNORM
+2025-08-18 13:46:58 | INFO     | data_processing.bioportal_processor:load_entities:549 - Loaded 0 entities from data\processed\bioportal\hp_entities.json
+2025-08-18 13:46:58 | INFO     | retrieval.kg_retrieval:_build_kg_graph:411 - Added 0 entities from HP
+2025-08-18 13:46:58 | INFO     | retrieval.kg_retrieval:_build_kg_graph:416 - Built KG graph with 15 nodes and 14 edges
+2025-08-18 13:46:58 | INFO     | retrieval.kg_retrieval:retrieve:619 - Retrieving KG information for query: What are the symptoms of Type 2 diabetes?...
+2025-08-18 13:46:58 | INFO     | fusion.knowledge_fusion:__init__:234 - Initialized DeepKnowledgeFusionModule with 3 layers, input_dim=384
+2025-08-18 13:46:58 | INFO     | retrieval.kg_retrieval:retrieve:619 - Retrieving KG information for query: What are the symptoms of Type 2 diabetes?...
+2025-08-18 13:46:58 | INFO     | retrieval.text_retrieval:__init__:55 - Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-08-18 13:46:58 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-18 13:46:58 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-18 13:47:00 | INFO     | retrieval.text_retrieval:__init__:60 - Embedding dimension: 384
+2025-08-18 13:47:00 | INFO     | retrieval.text_retrieval:encode_texts:75 - Encoding 1 texts with batch size 16
+2025-08-18 14:05:19 | WARNING  | utils.logging_setup:setup_logging:96 - Failed to initialize W&B: Error uploading run: returned error 401: {"data":{"upsertBucket":null},"errors":[{"message":"user is not logged in","path":["upsertBucket"],"extensions":{"code":"PERMISSION_ERROR"}}]}
+2025-08-18 14:05:19 | INFO     | utils.logging_setup:setup_logging:98 - Logging setup complete - Level: INFO
+2025-08-18 14:05:19 | INFO     | retrieval.text_retrieval:__init__:55 - Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-08-18 14:05:19 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-18 14:05:19 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-18 14:05:21 | INFO     | retrieval.text_retrieval:__init__:60 - Embedding dimension: 384
+2025-08-18 14:05:21 | INFO     | retrieval.text_retrieval:__init__:116 - Loaded existing collection: medical_abstracts
+2025-08-18 14:05:21 | WARNING  | retrieval.kg_retrieval:__init__:78 - Scientific spaCy model not found, using standard model
+2025-08-18 14:05:21 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-18 14:05:21 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-18 14:05:23 | INFO     | retrieval.kg_retrieval:_build_entity_embeddings:114 - Building entity embeddings for similarity matching
+2025-08-18 14:05:24 | WARNING  | retrieval.kg_retrieval:__init__:78 - Scientific spaCy model not found, using standard model
+2025-08-18 14:05:24 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-18 14:05:24 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-18 14:05:26 | INFO     | retrieval.kg_retrieval:_build_entity_embeddings:114 - Building entity embeddings for similarity matching
+2025-08-18 14:05:26 | INFO     | data_processing.bioportal_processor:load_entities:549 - Loaded 0 entities from data\processed\bioportal\snomedct_entities.json
+2025-08-18 14:05:26 | INFO     | retrieval.kg_retrieval:_build_kg_graph:411 - Added 0 entities from SNOMEDCT
+2025-08-18 14:05:26 | INFO     | data_processing.bioportal_processor:load_entities:549 - Loaded 15 entities from data\processed\bioportal\rxnorm_entities.json
+2025-08-18 14:05:26 | INFO     | retrieval.kg_retrieval:_build_kg_graph:411 - Added 15 entities from RXNORM
+2025-08-18 14:05:26 | INFO     | data_processing.bioportal_processor:load_entities:549 - Loaded 0 entities from data\processed\bioportal\hp_entities.json
+2025-08-18 14:05:26 | INFO     | retrieval.kg_retrieval:_build_kg_graph:411 - Added 0 entities from HP
+2025-08-18 14:05:26 | INFO     | retrieval.kg_retrieval:_build_kg_graph:416 - Built KG graph with 15 nodes and 14 edges
+2025-08-18 14:05:26 | INFO     | retrieval.kg_retrieval:retrieve:619 - Retrieving KG information for query: What are the symptoms of Type 2 diabetes?...
+2025-08-18 14:24:53 | WARNING  | utils.logging_setup:setup_logging:96 - Failed to initialize W&B: Error uploading run: returned error 401: {"data":{"upsertBucket":null},"errors":[{"message":"user is not logged in","path":["upsertBucket"],"extensions":{"code":"PERMISSION_ERROR"}}]}
+2025-08-18 14:24:53 | INFO     | utils.logging_setup:setup_logging:98 - Logging setup complete - Level: INFO
+2025-08-18 14:24:53 | INFO     | retrieval.text_retrieval:__init__:55 - Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-08-18 14:24:53 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-18 14:24:53 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-18 14:24:56 | INFO     | retrieval.text_retrieval:__init__:60 - Embedding dimension: 384
+2025-08-18 14:24:56 | INFO     | retrieval.text_retrieval:__init__:121 - Created new collection: medical_abstracts
+2025-08-18 14:24:56 | WARNING  | retrieval.kg_retrieval:__init__:78 - Scientific spaCy model not found, using standard model
+2025-08-18 14:24:57 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-18 14:24:57 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-18 14:24:59 | INFO     | retrieval.kg_retrieval:_build_entity_embeddings:114 - Building entity embeddings for similarity matching
+2025-08-18 14:25:00 | WARNING  | retrieval.kg_retrieval:__init__:78 - Scientific spaCy model not found, using standard model
+2025-08-18 14:25:01 | INFO     | sentence_transformers.SentenceTransformer:__init__:219 - Use pytorch device_name: cpu
+2025-08-18 14:25:01 | INFO     | sentence_transformers.SentenceTransformer:__init__:227 - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-18 14:25:03 | INFO     | retrieval.kg_retrieval:_build_entity_embeddings:114 - Building entity embeddings for similarity matching
+2025-08-18 14:25:04 | INFO     | data_processing.bioportal_processor:load_entities:549 - Loaded 0 entities from data\processed\bioportal\snomedct_entities.json
+2025-08-18 14:25:04 | INFO     | retrieval.kg_retrieval:_build_kg_graph:411 - Added 0 entities from SNOMEDCT
+2025-08-18 14:25:04 | INFO     | data_processing.bioportal_processor:load_entities:549 - Loaded 15 entities from data\processed\bioportal\rxnorm_entities.json
+2025-08-18 14:25:04 | INFO     | retrieval.kg_retrieval:_build_kg_graph:411 - Added 15 entities from RXNORM
+2025-08-18 14:25:04 | INFO     | data_processing.bioportal_processor:load_entities:549 - Loaded 0 entities from data\processed\bioportal\hp_entities.json
+2025-08-18 14:25:04 | INFO     | retrieval.kg_retrieval:_build_kg_graph:411 - Added 0 entities from HP
+2025-08-18 14:25:04 | INFO     | retrieval.kg_retrieval:_build_kg_graph:416 - Built KG graph with 15 nodes and 14 edges
+2025-08-18 14:25:04 | INFO     | retrieval.kg_retrieval:retrieve:619 - Retrieving KG information for query: What are the symptoms of Type 2 diabetes?...

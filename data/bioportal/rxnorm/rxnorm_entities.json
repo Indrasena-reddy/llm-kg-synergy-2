@@ -1,0 +1,226 @@
+[
+  {
+    "id": "http://purl.bioontology.org/ontology/RXNORM/6809",
+    "prefLabel": "Metformin",
+    "synonyms": [
+      "metformin hydrochloride"
+    ],
+    "definition": "Antidiabetic medication",
+    "parents": [],
+    "children": [
+      "http://purl.bioontology.org/ontology/RXNORM/253182"
+    ],
+    "ontology": "RXNORM"
+  },
+  {
+    "id": "http://purl.bioontology.org/ontology/RXNORM/253182",
+    "prefLabel": "Metformin 500 MG",
+    "synonyms": [
+      "metformin 500mg"
+    ],
+    "definition": "Metformin 500mg tablet",
+    "parents": [
+      "http://purl.bioontology.org/ontology/RXNORM/6809"
+    ],
+    "children": [
+      "http://purl.bioontology.org/ontology/RXNORM/860975"
+    ],
+    "ontology": "RXNORM"
+  },
+  {
+    "id": "http://purl.bioontology.org/ontology/RXNORM/860975",
+    "prefLabel": "Metformin 850 MG",
+    "synonyms": [
+      "metformin 850mg"
+    ],
+    "definition": "Metformin 850mg tablet",
+    "parents": [
+      "http://purl.bioontology.org/ontology/RXNORM/253182"
+    ],
+    "children": [
+      "http://purl.bioontology.org/ontology/RXNORM/1551"
+    ],
+    "ontology": "RXNORM"
+  },
+  {
+    "id": "http://purl.bioontology.org/ontology/RXNORM/1551",
+    "prefLabel": "Aspirin",
+    "synonyms": [
+      "acetylsalicylic acid",
+      "ASA"
+    ],
+    "definition": "Antiplatelet and analgesic",
+    "parents": [
+      "http://purl.bioontology.org/ontology/RXNORM/860975"
+    ],
+    "children": [
+      "http://purl.bioontology.org/ontology/RXNORM/318272"
+    ],
+    "ontology": "RXNORM"
+  },
+  {
+    "id": "http://purl.bioontology.org/ontology/RXNORM/318272",
+    "prefLabel": "Aspirin 81 MG",
+    "synonyms": [
+      "baby aspirin"
+    ],
+    "definition": "Low-dose aspirin",
+    "parents": [
+      "http://purl.bioontology.org/ontology/RXNORM/1551"
+    ],
+    "children": [
+      "http://purl.bioontology.org/ontology/RXNORM/1998"
+    ],
+    "ontology": "RXNORM"
+  },
+  {
+    "id": "http://purl.bioontology.org/ontology/RXNORM/1998",
+    "prefLabel": "Atenolol",
+    "synonyms": [
+      "tenormin"
+    ],
+    "definition": "Beta-blocker for hypertension",
+    "parents": [
+      "http://purl.bioontology.org/ontology/RXNORM/318272"
+    ],
+    "children": [
+      "http://purl.bioontology.org/ontology/RXNORM/197361"
+    ],
+    "ontology": "RXNORM"
+  },
+  {
+    "id": "http://purl.bioontology.org/ontology/RXNORM/197361",
+    "prefLabel": "Atenolol 50 MG",
+    "synonyms": [
+      "atenolol 50mg"
+    ],
+    "definition": "Atenolol 50mg tablet",
+    "parents": [
+      "http://purl.bioontology.org/ontology/RXNORM/1998"
+    ],
+    "children": [
+      "http://purl.bioontology.org/ontology/RXNORM/29046"
+    ],
+    "ontology": "RXNORM"
+  },
+  {
+    "id": "http://purl.bioontology.org/ontology/RXNORM/29046",
+    "prefLabel": "Lisinopril",
+    "synonyms": [
+      "prinivil",
+      "zestril"
+    ],
+    "definition": "ACE inhibitor",
+    "parents": [
+      "http://purl.bioontology.org/ontology/RXNORM/197361"
+    ],
+    "children": [
+      "http://purl.bioontology.org/ontology/RXNORM/314077"
+    ],
+    "ontology": "RXNORM"
+  },
+  {
+    "id": "http://purl.bioontology.org/ontology/RXNORM/314077",
+    "prefLabel": "Lisinopril 10 MG",
+    "synonyms": [
+      "lisinopril 10mg"
+    ],
+    "definition": "Lisinopril 10mg tablet",
+    "parents": [
+      "http://purl.bioontology.org/ontology/RXNORM/29046"
+    ],
+    "children": [
+      "http://purl.bioontology.org/ontology/RXNORM/2670"
+    ],
+    "ontology": "RXNORM"
+  },
+  {
+    "id": "http://purl.bioontology.org/ontology/RXNORM/2670",
+    "prefLabel": "Simvastatin",
+    "synonyms": [
+      "zocor"
+    ],
+    "definition": "Statin for cholesterol",
+    "parents": [
+      "http://purl.bioontology.org/ontology/RXNORM/314077"
+    ],
+    "children": [
+      "http://purl.bioontology.org/ontology/RXNORM/312961"
+    ],
+    "ontology": "RXNORM"
+  },
+  {
+    "id": "http://purl.bioontology.org/ontology/RXNORM/312961",
+    "prefLabel": "Simvastatin 20 MG",
+    "synonyms": [
+      "simvastatin 20mg"
+    ],
+    "definition": "Simvastatin 20mg tablet",
+    "parents": [
+      "http://purl.bioontology.org/ontology/RXNORM/2670"
+    ],
+    "children": [
+      "http://purl.bioontology.org/ontology/RXNORM/4493"
+    ],
+    "ontology": "RXNORM"
+  },
+  {
+    "id": "http://purl.bioontology.org/ontology/RXNORM/4493",
+    "prefLabel": "Levothyroxine",
+    "synonyms": [
+      "synthroid",
+      "levoxyl"
+    ],
+    "definition": "Thyroid hormone replacement",
+    "parents": [
+      "http://purl.bioontology.org/ontology/RXNORM/312961"
+    ],
+    "children": [
+      "http://purl.bioontology.org/ontology/RXNORM/966245"
+    ],
+    "ontology": "RXNORM"
+  },
+  {
+    "id": "http://purl.bioontology.org/ontology/RXNORM/966245",
+    "prefLabel": "Levothyroxine 50 MCG",
+    "synonyms": [
+      "levothyroxine 50mcg"
+    ],
+    "definition": "Levothyroxine 50mcg tablet",
+    "parents": [
+      "http://purl.bioontology.org/ontology/RXNORM/4493"
+    ],
+    "children": [
+      "http://purl.bioontology.org/ontology/RXNORM/2551"
+    ],
+    "ontology": "RXNORM"
+  },
+  {
+    "id": "http://purl.bioontology.org/ontology/RXNORM/2551",
+    "prefLabel": "Furosemide",
+    "synonyms": [
+      "lasix"
+    ],
+    "definition": "Loop diuretic",
+    "parents": [
+      "http://purl.bioontology.org/ontology/RXNORM/966245"
+    ],
+    "children": [
+      "http://purl.bioontology.org/ontology/RXNORM/310429"
+    ],
+    "ontology": "RXNORM"
+  },
+  {
+    "id": "http://purl.bioontology.org/ontology/RXNORM/310429",
+    "prefLabel": "Furosemide 40 MG",
+    "synonyms": [
+      "furosemide 40mg"
+    ],
+    "definition": "Furosemide 40mg tablet",
+    "parents": [
+      "http://purl.bioontology.org/ontology/RXNORM/2551"
+    ],
+    "children": [],
+    "ontology": "RXNORM"
+  }
+]

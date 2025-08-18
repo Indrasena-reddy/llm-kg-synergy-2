@@ -1,0 +1,16 @@
+{"time":"2025-08-17T22:20:10.7448725+02:00","level":"INFO","msg":"stream: starting","core version":"0.21.1"}
+{"time":"2025-08-17T22:20:14.1120248+02:00","level":"INFO","msg":"stream: created new stream","id":"newghoym"}
+{"time":"2025-08-17T22:20:14.1120248+02:00","level":"INFO","msg":"stream: started","id":"newghoym"}
+{"time":"2025-08-17T22:20:14.1120248+02:00","level":"INFO","msg":"writer: started","stream_id":"newghoym"}
+{"time":"2025-08-17T22:20:14.1125506+02:00","level":"INFO","msg":"sender: started","stream_id":"newghoym"}
+{"time":"2025-08-17T22:20:14.1125506+02:00","level":"INFO","msg":"handler: started","stream_id":"newghoym"}
+{"time":"2025-08-17T22:20:14.2758373+02:00","level":"ERROR","msg":"HTTP error","status":401,"method":"POST","url":"https://api.wandb.ai/graphql"}
+{"time":"2025-08-17T22:20:14.2765523+02:00","level":"ERROR","msg":"runupserter: failed to init run","error":"returned error 401: {\"data\":{\"upsertBucket\":null},\"errors\":[{\"message\":\"user is not logged in\",\"path\":[\"upsertBucket\"],\"extensions\":{\"code\":\"PERMISSION_ERROR\"}}]}"}
+{"time":"2025-08-17T22:27:12.6254087+02:00","level":"INFO","msg":"stream: closing","id":"newghoym"}
+{"time":"2025-08-17T22:27:12.6313361+02:00","level":"ERROR","msg":"sender: uploadConfigFile: stream: no run"}
+{"time":"2025-08-17T22:27:12.8215721+02:00","level":"ERROR","msg":"HTTP error","status":404,"method":"POST","url":"https://api.wandb.ai/graphql"}
+{"time":"2025-08-17T22:27:12.8222002+02:00","level":"ERROR","msg":"runfiles: CreateRunFiles returned error: returned error 404: {\"data\":{\"createRunFiles\":null},\"errors\":[{\"message\":\"entity your_username not found during createRunFiles\",\"path\":[\"createRunFiles\"]}]}"}
+{"time":"2025-08-17T22:27:12.8254107+02:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-08-17T22:27:12.8259891+02:00","level":"INFO","msg":"handler: closed","stream_id":"newghoym"}
+{"time":"2025-08-17T22:27:12.8265883+02:00","level":"INFO","msg":"sender: closed","stream_id":"newghoym"}
+{"time":"2025-08-17T22:27:12.8265883+02:00","level":"INFO","msg":"stream: closed","id":"newghoym"}

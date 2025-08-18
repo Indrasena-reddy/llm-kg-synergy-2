@@ -1,0 +1,16 @@
+{"time":"2025-08-18T13:46:49.7590325+02:00","level":"INFO","msg":"stream: starting","core version":"0.21.1"}
+{"time":"2025-08-18T13:46:51.2056133+02:00","level":"INFO","msg":"stream: created new stream","id":"ur89nnr9"}
+{"time":"2025-08-18T13:46:51.2056133+02:00","level":"INFO","msg":"stream: started","id":"ur89nnr9"}
+{"time":"2025-08-18T13:46:51.2062864+02:00","level":"INFO","msg":"writer: started","stream_id":"ur89nnr9"}
+{"time":"2025-08-18T13:46:51.2062864+02:00","level":"INFO","msg":"handler: started","stream_id":"ur89nnr9"}
+{"time":"2025-08-18T13:46:51.2062864+02:00","level":"INFO","msg":"sender: started","stream_id":"ur89nnr9"}
+{"time":"2025-08-18T13:46:51.3487723+02:00","level":"ERROR","msg":"HTTP error","status":401,"method":"POST","url":"https://api.wandb.ai/graphql"}
+{"time":"2025-08-18T13:46:51.3487723+02:00","level":"ERROR","msg":"runupserter: failed to init run","error":"returned error 401: {\"data\":{\"upsertBucket\":null},\"errors\":[{\"message\":\"user is not logged in\",\"path\":[\"upsertBucket\"],\"extensions\":{\"code\":\"PERMISSION_ERROR\"}}]}"}
+{"time":"2025-08-18T13:47:01.4081505+02:00","level":"INFO","msg":"stream: closing","id":"ur89nnr9"}
+{"time":"2025-08-18T13:47:01.4098474+02:00","level":"ERROR","msg":"sender: uploadConfigFile: stream: no run"}
+{"time":"2025-08-18T13:47:01.601723+02:00","level":"ERROR","msg":"HTTP error","status":404,"method":"POST","url":"https://api.wandb.ai/graphql"}
+{"time":"2025-08-18T13:47:01.6023324+02:00","level":"ERROR","msg":"runfiles: CreateRunFiles returned error: returned error 404: {\"data\":{\"createRunFiles\":null},\"errors\":[{\"message\":\"entity your_username not found during createRunFiles\",\"path\":[\"createRunFiles\"]}]}"}
+{"time":"2025-08-18T13:47:01.6059718+02:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-08-18T13:47:01.6062023+02:00","level":"INFO","msg":"handler: closed","stream_id":"ur89nnr9"}
+{"time":"2025-08-18T13:47:01.6074412+02:00","level":"INFO","msg":"sender: closed","stream_id":"ur89nnr9"}
+{"time":"2025-08-18T13:47:01.6074412+02:00","level":"INFO","msg":"stream: closed","id":"ur89nnr9"}

@@ -1,0 +1,925 @@
+{
+  "entities": {
+    "http://snomed.info/id/73211009": {
+      "id": "http://snomed.info/id/73211009",
+      "prefLabel": "Diabetes mellitus",
+      "synonyms": [
+        "diabetes",
+        "DM"
+      ],
+      "definition": "A group of metabolic disorders characterized by high blood sugar",
+      "parents": [],
+      "children": [
+        "http://snomed.info/id/44054006"
+      ],
+      "ontology": "SNOMED_CT"
+    },
+    "http://snomed.info/id/44054006": {
+      "id": "http://snomed.info/id/44054006",
+      "prefLabel": "Type 2 diabetes mellitus",
+      "synonyms": [
+        "type 2 diabetes",
+        "NIDDM"
+      ],
+      "definition": "Non-insulin-dependent diabetes mellitus",
+      "parents": [
+        "http://snomed.info/id/73211009"
+      ],
+      "children": [
+        "http://snomed.info/id/46635009"
+      ],
+      "ontology": "SNOMED_CT"
+    },
+    "http://snomed.info/id/46635009": {
+      "id": "http://snomed.info/id/46635009",
+      "prefLabel": "Type 1 diabetes mellitus",
+      "synonyms": [
+        "type 1 diabetes",
+        "IDDM"
+      ],
+      "definition": "Insulin-dependent diabetes mellitus",
+      "parents": [
+        "http://snomed.info/id/44054006"
+      ],
+      "children": [
+        "http://snomed.info/id/38341003"
+      ],
+      "ontology": "SNOMED_CT"
+    },
+    "http://snomed.info/id/38341003": {
+      "id": "http://snomed.info/id/38341003",
+      "prefLabel": "Hypertensive disorder",
+      "synonyms": [
+        "hypertension",
+        "high blood pressure"
+      ],
+      "definition": "Persistent high arterial blood pressure",
+      "parents": [
+        "http://snomed.info/id/46635009"
+      ],
+      "children": [
+        "http://snomed.info/id/397598008"
+      ],
+      "ontology": "SNOMED_CT"
+    },
+    "http://snomed.info/id/397598008": {
+      "id": "http://snomed.info/id/397598008",
+      "prefLabel": "Essential hypertension",
+      "synonyms": [
+        "primary hypertension"
+      ],
+      "definition": "Primary hypertension with no known cause",
+      "parents": [
+        "http://snomed.info/id/38341003"
+      ],
+      "children": [
+        "http://snomed.info/id/363346000"
+      ],
+      "ontology": "SNOMED_CT"
+    },
+    "http://snomed.info/id/363346000": {
+      "id": "http://snomed.info/id/363346000",
+      "prefLabel": "Malignant neoplastic disease",
+      "synonyms": [
+        "cancer",
+        "malignancy"
+      ],
+      "definition": "Cancer or malignant tumor",
+      "parents": [
+        "http://snomed.info/id/397598008"
+      ],
+      "children": [
+        "http://snomed.info/id/254837009"
+      ],
+      "ontology": "SNOMED_CT"
+    },
+    "http://snomed.info/id/254837009": {
+      "id": "http://snomed.info/id/254837009",
+      "prefLabel": "Breast carcinoma",
+      "synonyms": [
+        "breast cancer"
+      ],
+      "definition": "Malignant neoplasm of breast",
+      "parents": [
+        "http://snomed.info/id/363346000"
+      ],
+      "children": [
+        "http://snomed.info/id/93761005"
+      ],
+      "ontology": "SNOMED_CT"
+    },
+    "http://snomed.info/id/93761005": {
+      "id": "http://snomed.info/id/93761005",
+      "prefLabel": "Primary malignant neoplasm of lung",
+      "synonyms": [
+        "lung cancer"
+      ],
+      "definition": "Lung cancer",
+      "parents": [
+        "http://snomed.info/id/254837009"
+      ],
+      "children": [
+        "http://snomed.info/id/413839001"
+      ],
+      "ontology": "SNOMED_CT"
+    },
+    "http://snomed.info/id/413839001": {
+      "id": "http://snomed.info/id/413839001",
+      "prefLabel": "Chronic kidney disease",
+      "synonyms": [
+        "CKD",
+        "chronic renal disease"
+      ],
+      "definition": "Progressive loss of kidney function",
+      "parents": [
+        "http://snomed.info/id/93761005"
+      ],
+      "children": [
+        "http://snomed.info/id/22298006"
+      ],
+      "ontology": "SNOMED_CT"
+    },
+    "http://snomed.info/id/22298006": {
+      "id": "http://snomed.info/id/22298006",
+      "prefLabel": "Myocardial infarction",
+      "synonyms": [
+        "MI",
+        "heart attack"
+      ],
+      "definition": "Heart attack",
+      "parents": [
+        "http://snomed.info/id/413839001"
+      ],
+      "children": [
+        "http://snomed.info/id/49601007"
+      ],
+      "ontology": "SNOMED_CT"
+    },
+    "http://snomed.info/id/49601007": {
+      "id": "http://snomed.info/id/49601007",
+      "prefLabel": "Disorder of cardiovascular system",
+      "synonyms": [
+        "CVD",
+        "heart disease"
+      ],
+      "definition": "Cardiovascular disease",
+      "parents": [
+        "http://snomed.info/id/22298006"
+      ],
+      "children": [
+        "http://snomed.info/id/271737000"
+      ],
+      "ontology": "SNOMED_CT"
+    },
+    "http://snomed.info/id/271737000": {
+      "id": "http://snomed.info/id/271737000",
+      "prefLabel": "Anemia",
+      "synonyms": [
+        "anaemia"
+      ],
+      "definition": "Deficiency of red blood cells",
+      "parents": [
+        "http://snomed.info/id/49601007"
+      ],
+      "children": [
+        "http://snomed.info/id/195967001"
+      ],
+      "ontology": "SNOMED_CT"
+    },
+    "http://snomed.info/id/195967001": {
+      "id": "http://snomed.info/id/195967001",
+      "prefLabel": "Asthma",
+      "synonyms": [
+        "bronchial asthma"
+      ],
+      "definition": "Chronic respiratory condition",
+      "parents": [
+        "http://snomed.info/id/271737000"
+      ],
+      "children": [
+        "http://snomed.info/id/40930008"
+      ],
+      "ontology": "SNOMED_CT"
+    },
+    "http://snomed.info/id/40930008": {
+      "id": "http://snomed.info/id/40930008",
+      "prefLabel": "Hypothyroidism",
+      "synonyms": [
+        "underactive thyroid"
+      ],
+      "definition": "Underactive thyroid",
+      "parents": [
+        "http://snomed.info/id/195967001"
+      ],
+      "children": [
+        "http://snomed.info/id/34486009"
+      ],
+      "ontology": "SNOMED_CT"
+    },
+    "http://snomed.info/id/34486009": {
+      "id": "http://snomed.info/id/34486009",
+      "prefLabel": "Hyperthyroidism",
+      "synonyms": [
+        "overactive thyroid"
+      ],
+      "definition": "Overactive thyroid",
+      "parents": [
+        "http://snomed.info/id/40930008"
+      ],
+      "children": [
+        "http://snomed.info/id/2776000"
+      ],
+      "ontology": "SNOMED_CT"
+    },
+    "http://snomed.info/id/2776000": {
+      "id": "http://snomed.info/id/2776000",
+      "prefLabel": "Delirium",
+      "synonyms": [
+        "acute confusion"
+      ],
+      "definition": "Acute confusional state",
+      "parents": [
+        "http://snomed.info/id/34486009"
+      ],
+      "children": [],
+      "ontology": "SNOMED_CT"
+    },
+    "http://purl.bioontology.org/ontology/RXNORM/6809": {
+      "id": "http://purl.bioontology.org/ontology/RXNORM/6809",
+      "prefLabel": "Metformin",
+      "synonyms": [
+        "metformin hydrochloride"
+      ],
+      "definition": "Antidiabetic medication",
+      "parents": [],
+      "children": [
+        "http://purl.bioontology.org/ontology/RXNORM/253182"
+      ],
+      "ontology": "RXNORM"
+    },
+    "http://purl.bioontology.org/ontology/RXNORM/253182": {
+      "id": "http://purl.bioontology.org/ontology/RXNORM/253182",
+      "prefLabel": "Metformin 500 MG",
+      "synonyms": [
+        "metformin 500mg"
+      ],
+      "definition": "Metformin 500mg tablet",
+      "parents": [
+        "http://purl.bioontology.org/ontology/RXNORM/6809"
+      ],
+      "children": [
+        "http://purl.bioontology.org/ontology/RXNORM/860975"
+      ],
+      "ontology": "RXNORM"
+    },
+    "http://purl.bioontology.org/ontology/RXNORM/860975": {
+      "id": "http://purl.bioontology.org/ontology/RXNORM/860975",
+      "prefLabel": "Metformin 850 MG",
+      "synonyms": [
+        "metformin 850mg"
+      ],
+      "definition": "Metformin 850mg tablet",
+      "parents": [
+        "http://purl.bioontology.org/ontology/RXNORM/253182"
+      ],
+      "children": [
+        "http://purl.bioontology.org/ontology/RXNORM/1551"
+      ],
+      "ontology": "RXNORM"
+    },
+    "http://purl.bioontology.org/ontology/RXNORM/1551": {
+      "id": "http://purl.bioontology.org/ontology/RXNORM/1551",
+      "prefLabel": "Aspirin",
+      "synonyms": [
+        "acetylsalicylic acid",
+        "ASA"
+      ],
+      "definition": "Antiplatelet and analgesic",
+      "parents": [
+        "http://purl.bioontology.org/ontology/RXNORM/860975"
+      ],
+      "children": [
+        "http://purl.bioontology.org/ontology/RXNORM/318272"
+      ],
+      "ontology": "RXNORM"
+    },
+    "http://purl.bioontology.org/ontology/RXNORM/318272": {
+      "id": "http://purl.bioontology.org/ontology/RXNORM/318272",
+      "prefLabel": "Aspirin 81 MG",
+      "synonyms": [
+        "baby aspirin"
+      ],
+      "definition": "Low-dose aspirin",
+      "parents": [
+        "http://purl.bioontology.org/ontology/RXNORM/1551"
+      ],
+      "children": [
+        "http://purl.bioontology.org/ontology/RXNORM/1998"
+      ],
+      "ontology": "RXNORM"
+    },
+    "http://purl.bioontology.org/ontology/RXNORM/1998": {
+      "id": "http://purl.bioontology.org/ontology/RXNORM/1998",
+      "prefLabel": "Atenolol",
+      "synonyms": [
+        "tenormin"
+      ],
+      "definition": "Beta-blocker for hypertension",
+      "parents": [
+        "http://purl.bioontology.org/ontology/RXNORM/318272"
+      ],
+      "children": [
+        "http://purl.bioontology.org/ontology/RXNORM/197361"
+      ],
+      "ontology": "RXNORM"
+    },
+    "http://purl.bioontology.org/ontology/RXNORM/197361": {
+      "id": "http://purl.bioontology.org/ontology/RXNORM/197361",
+      "prefLabel": "Atenolol 50 MG",
+      "synonyms": [
+        "atenolol 50mg"
+      ],
+      "definition": "Atenolol 50mg tablet",
+      "parents": [
+        "http://purl.bioontology.org/ontology/RXNORM/1998"
+      ],
+      "children": [
+        "http://purl.bioontology.org/ontology/RXNORM/29046"
+      ],
+      "ontology": "RXNORM"
+    },
+    "http://purl.bioontology.org/ontology/RXNORM/29046": {
+      "id": "http://purl.bioontology.org/ontology/RXNORM/29046",
+      "prefLabel": "Lisinopril",
+      "synonyms": [
+        "prinivil",
+        "zestril"
+      ],
+      "definition": "ACE inhibitor",
+      "parents": [
+        "http://purl.bioontology.org/ontology/RXNORM/197361"
+      ],
+      "children": [
+        "http://purl.bioontology.org/ontology/RXNORM/314077"
+      ],
+      "ontology": "RXNORM"
+    },
+    "http://purl.bioontology.org/ontology/RXNORM/314077": {
+      "id": "http://purl.bioontology.org/ontology/RXNORM/314077",
+      "prefLabel": "Lisinopril 10 MG",
+      "synonyms": [
+        "lisinopril 10mg"
+      ],
+      "definition": "Lisinopril 10mg tablet",
+      "parents": [
+        "http://purl.bioontology.org/ontology/RXNORM/29046"
+      ],
+      "children": [
+        "http://purl.bioontology.org/ontology/RXNORM/2670"
+      ],
+      "ontology": "RXNORM"
+    },
+    "http://purl.bioontology.org/ontology/RXNORM/2670": {
+      "id": "http://purl.bioontology.org/ontology/RXNORM/2670",
+      "prefLabel": "Simvastatin",
+      "synonyms": [
+        "zocor"
+      ],
+      "definition": "Statin for cholesterol",
+      "parents": [
+        "http://purl.bioontology.org/ontology/RXNORM/314077"
+      ],
+      "children": [
+        "http://purl.bioontology.org/ontology/RXNORM/312961"
+      ],
+      "ontology": "RXNORM"
+    },
+    "http://purl.bioontology.org/ontology/RXNORM/312961": {
+      "id": "http://purl.bioontology.org/ontology/RXNORM/312961",
+      "prefLabel": "Simvastatin 20 MG",
+      "synonyms": [
+        "simvastatin 20mg"
+      ],
+      "definition": "Simvastatin 20mg tablet",
+      "parents": [
+        "http://purl.bioontology.org/ontology/RXNORM/2670"
+      ],
+      "children": [
+        "http://purl.bioontology.org/ontology/RXNORM/4493"
+      ],
+      "ontology": "RXNORM"
+    },
+    "http://purl.bioontology.org/ontology/RXNORM/4493": {
+      "id": "http://purl.bioontology.org/ontology/RXNORM/4493",
+      "prefLabel": "Levothyroxine",
+      "synonyms": [
+        "synthroid",
+        "levoxyl"
+      ],
+      "definition": "Thyroid hormone replacement",
+      "parents": [
+        "http://purl.bioontology.org/ontology/RXNORM/312961"
+      ],
+      "children": [
+        "http://purl.bioontology.org/ontology/RXNORM/966245"
+      ],
+      "ontology": "RXNORM"
+    },
+    "http://purl.bioontology.org/ontology/RXNORM/966245": {
+      "id": "http://purl.bioontology.org/ontology/RXNORM/966245",
+      "prefLabel": "Levothyroxine 50 MCG",
+      "synonyms": [
+        "levothyroxine 50mcg"
+      ],
+      "definition": "Levothyroxine 50mcg tablet",
+      "parents": [
+        "http://purl.bioontology.org/ontology/RXNORM/4493"
+      ],
+      "children": [
+        "http://purl.bioontology.org/ontology/RXNORM/2551"
+      ],
+      "ontology": "RXNORM"
+    },
+    "http://purl.bioontology.org/ontology/RXNORM/2551": {
+      "id": "http://purl.bioontology.org/ontology/RXNORM/2551",
+      "prefLabel": "Furosemide",
+      "synonyms": [
+        "lasix"
+      ],
+      "definition": "Loop diuretic",
+      "parents": [
+        "http://purl.bioontology.org/ontology/RXNORM/966245"
+      ],
+      "children": [
+        "http://purl.bioontology.org/ontology/RXNORM/310429"
+      ],
+      "ontology": "RXNORM"
+    },
+    "http://purl.bioontology.org/ontology/RXNORM/310429": {
+      "id": "http://purl.bioontology.org/ontology/RXNORM/310429",
+      "prefLabel": "Furosemide 40 MG",
+      "synonyms": [
+        "furosemide 40mg"
+      ],
+      "definition": "Furosemide 40mg tablet",
+      "parents": [
+        "http://purl.bioontology.org/ontology/RXNORM/2551"
+      ],
+      "children": [],
+      "ontology": "RXNORM"
+    },
+    "http://purl.obolibrary.org/obo/HP_0000819": {
+      "id": "http://purl.obolibrary.org/obo/HP_0000819",
+      "prefLabel": "Diabetes mellitus",
+      "synonyms": [
+        "diabetes"
+      ],
+      "definition": "Diabetes mellitus",
+      "parents": [],
+      "children": [
+        "http://purl.obolibrary.org/obo/HP_0000822"
+      ],
+      "ontology": "HPO"
+    },
+    "http://purl.obolibrary.org/obo/HP_0000822": {
+      "id": "http://purl.obolibrary.org/obo/HP_0000822",
+      "prefLabel": "Hypertension",
+      "synonyms": [
+        "high blood pressure"
+      ],
+      "definition": "High blood pressure",
+      "parents": [
+        "http://purl.obolibrary.org/obo/HP_0000819"
+      ],
+      "children": [
+        "http://purl.obolibrary.org/obo/HP_0002664"
+      ],
+      "ontology": "HPO"
+    },
+    "http://purl.obolibrary.org/obo/HP_0002664": {
+      "id": "http://purl.obolibrary.org/obo/HP_0002664",
+      "prefLabel": "Neoplasm",
+      "synonyms": [
+        "tumor",
+        "cancer"
+      ],
+      "definition": "An abnormal mass of tissue",
+      "parents": [
+        "http://purl.obolibrary.org/obo/HP_0000822"
+      ],
+      "children": [
+        "http://purl.obolibrary.org/obo/HP_0001297"
+      ],
+      "ontology": "HPO"
+    },
+    "http://purl.obolibrary.org/obo/HP_0001297": {
+      "id": "http://purl.obolibrary.org/obo/HP_0001297",
+      "prefLabel": "Stroke",
+      "synonyms": [
+        "CVA"
+      ],
+      "definition": "Cerebrovascular accident",
+      "parents": [
+        "http://purl.obolibrary.org/obo/HP_0002664"
+      ],
+      "children": [
+        "http://purl.obolibrary.org/obo/HP_0001626"
+      ],
+      "ontology": "HPO"
+    },
+    "http://purl.obolibrary.org/obo/HP_0001626": {
+      "id": "http://purl.obolibrary.org/obo/HP_0001626",
+      "prefLabel": "Abnormality of the cardiovascular system",
+      "synonyms": [
+        "heart problem"
+      ],
+      "definition": "Cardiovascular abnormality",
+      "parents": [
+        "http://purl.obolibrary.org/obo/HP_0001297"
+      ],
+      "children": [
+        "http://purl.obolibrary.org/obo/HP_0002086"
+      ],
+      "ontology": "HPO"
+    },
+    "http://purl.obolibrary.org/obo/HP_0002086": {
+      "id": "http://purl.obolibrary.org/obo/HP_0002086",
+      "prefLabel": "Abnormality of the respiratory system",
+      "synonyms": [
+        "breathing problem"
+      ],
+      "definition": "Respiratory abnormality",
+      "parents": [
+        "http://purl.obolibrary.org/obo/HP_0001626"
+      ],
+      "children": [
+        "http://purl.obolibrary.org/obo/HP_0000118"
+      ],
+      "ontology": "HPO"
+    },
+    "http://purl.obolibrary.org/obo/HP_0000118": {
+      "id": "http://purl.obolibrary.org/obo/HP_0000118",
+      "prefLabel": "Phenotypic abnormality",
+      "synonyms": [
+        "abnormal phenotype"
+      ],
+      "definition": "A phenotypic abnormality",
+      "parents": [
+        "http://purl.obolibrary.org/obo/HP_0002086"
+      ],
+      "children": [
+        "http://purl.obolibrary.org/obo/HP_0001507"
+      ],
+      "ontology": "HPO"
+    },
+    "http://purl.obolibrary.org/obo/HP_0001507": {
+      "id": "http://purl.obolibrary.org/obo/HP_0001507",
+      "prefLabel": "Growth abnormality",
+      "synonyms": [
+        "growth problem"
+      ],
+      "definition": "Abnormal growth",
+      "parents": [
+        "http://purl.obolibrary.org/obo/HP_0000118"
+      ],
+      "children": [
+        "http://purl.obolibrary.org/obo/HP_0000478"
+      ],
+      "ontology": "HPO"
+    },
+    "http://purl.obolibrary.org/obo/HP_0000478": {
+      "id": "http://purl.obolibrary.org/obo/HP_0000478",
+      "prefLabel": "Abnormality of the eye",
+      "synonyms": [
+        "eye problem"
+      ],
+      "definition": "Eye abnormality",
+      "parents": [
+        "http://purl.obolibrary.org/obo/HP_0001507"
+      ],
+      "children": [
+        "http://purl.obolibrary.org/obo/HP_0000598"
+      ],
+      "ontology": "HPO"
+    },
+    "http://purl.obolibrary.org/obo/HP_0000598": {
+      "id": "http://purl.obolibrary.org/obo/HP_0000598",
+      "prefLabel": "Abnormality of the ear",
+      "synonyms": [
+        "ear problem"
+      ],
+      "definition": "Ear abnormality",
+      "parents": [
+        "http://purl.obolibrary.org/obo/HP_0000478"
+      ],
+      "children": [
+        "http://purl.obolibrary.org/obo/HP_0000152"
+      ],
+      "ontology": "HPO"
+    },
+    "http://purl.obolibrary.org/obo/HP_0000152": {
+      "id": "http://purl.obolibrary.org/obo/HP_0000152",
+      "prefLabel": "Abnormality of head or neck",
+      "synonyms": [
+        "head/neck problem"
+      ],
+      "definition": "Head or neck abnormality",
+      "parents": [
+        "http://purl.obolibrary.org/obo/HP_0000598"
+      ],
+      "children": [
+        "http://purl.obolibrary.org/obo/HP_0001574"
+      ],
+      "ontology": "HPO"
+    },
+    "http://purl.obolibrary.org/obo/HP_0001574": {
+      "id": "http://purl.obolibrary.org/obo/HP_0001574",
+      "prefLabel": "Abnormality of the integument",
+      "synonyms": [
+        "skin problem"
+      ],
+      "definition": "Skin abnormality",
+      "parents": [
+        "http://purl.obolibrary.org/obo/HP_0000152"
+      ],
+      "children": [
+        "http://purl.obolibrary.org/obo/HP_0000707"
+      ],
+      "ontology": "HPO"
+    },
+    "http://purl.obolibrary.org/obo/HP_0000707": {
+      "id": "http://purl.obolibrary.org/obo/HP_0000707",
+      "prefLabel": "Abnormality of the nervous system",
+      "synonyms": [
+        "neurological problem"
+      ],
+      "definition": "Nervous system abnormality",
+      "parents": [
+        "http://purl.obolibrary.org/obo/HP_0001574"
+      ],
+      "children": [
+        "http://purl.obolibrary.org/obo/HP_0000769"
+      ],
+      "ontology": "HPO"
+    },
+    "http://purl.obolibrary.org/obo/HP_0000769": {
+      "id": "http://purl.obolibrary.org/obo/HP_0000769",
+      "prefLabel": "Abnormality of the breast",
+      "synonyms": [
+        "breast problem"
+      ],
+      "definition": "Breast abnormality",
+      "parents": [
+        "http://purl.obolibrary.org/obo/HP_0000707"
+      ],
+      "children": [
+        "http://purl.obolibrary.org/obo/HP_0001197"
+      ],
+      "ontology": "HPO"
+    },
+    "http://purl.obolibrary.org/obo/HP_0001197": {
+      "id": "http://purl.obolibrary.org/obo/HP_0001197",
+      "prefLabel": "Abnormality of prenatal development",
+      "synonyms": [
+        "prenatal problem"
+      ],
+      "definition": "Prenatal abnormality",
+      "parents": [
+        "http://purl.obolibrary.org/obo/HP_0000769"
+      ],
+      "children": [],
+      "ontology": "HPO"
+    }
+  },
+  "label_to_id": {
+    "diabetes mellitus": "http://purl.obolibrary.org/obo/HP_0000819",
+    "type 2 diabetes mellitus": "http://snomed.info/id/44054006",
+    "type 1 diabetes mellitus": "http://snomed.info/id/46635009",
+    "hypertensive disorder": "http://snomed.info/id/38341003",
+    "essential hypertension": "http://snomed.info/id/397598008",
+    "malignant neoplastic disease": "http://snomed.info/id/363346000",
+    "breast carcinoma": "http://snomed.info/id/254837009",
+    "primary malignant neoplasm of lung": "http://snomed.info/id/93761005",
+    "chronic kidney disease": "http://snomed.info/id/413839001",
+    "myocardial infarction": "http://snomed.info/id/22298006",
+    "disorder of cardiovascular system": "http://snomed.info/id/49601007",
+    "anemia": "http://snomed.info/id/271737000",
+    "asthma": "http://snomed.info/id/195967001",
+    "hypothyroidism": "http://snomed.info/id/40930008",
+    "hyperthyroidism": "http://snomed.info/id/34486009",
+    "delirium": "http://snomed.info/id/2776000",
+    "metformin": "http://purl.bioontology.org/ontology/RXNORM/6809",
+    "metformin 500 mg": "http://purl.bioontology.org/ontology/RXNORM/253182",
+    "metformin 850 mg": "http://purl.bioontology.org/ontology/RXNORM/860975",
+    "aspirin": "http://purl.bioontology.org/ontology/RXNORM/1551",
+    "aspirin 81 mg": "http://purl.bioontology.org/ontology/RXNORM/318272",
+    "atenolol": "http://purl.bioontology.org/ontology/RXNORM/1998",
+    "atenolol 50 mg": "http://purl.bioontology.org/ontology/RXNORM/197361",
+    "lisinopril": "http://purl.bioontology.org/ontology/RXNORM/29046",
+    "lisinopril 10 mg": "http://purl.bioontology.org/ontology/RXNORM/314077",
+    "simvastatin": "http://purl.bioontology.org/ontology/RXNORM/2670",
+    "simvastatin 20 mg": "http://purl.bioontology.org/ontology/RXNORM/312961",
+    "levothyroxine": "http://purl.bioontology.org/ontology/RXNORM/4493",
+    "levothyroxine 50 mcg": "http://purl.bioontology.org/ontology/RXNORM/966245",
+    "furosemide": "http://purl.bioontology.org/ontology/RXNORM/2551",
+    "furosemide 40 mg": "http://purl.bioontology.org/ontology/RXNORM/310429",
+    "hypertension": "http://purl.obolibrary.org/obo/HP_0000822",
+    "neoplasm": "http://purl.obolibrary.org/obo/HP_0002664",
+    "stroke": "http://purl.obolibrary.org/obo/HP_0001297",
+    "abnormality of the cardiovascular system": "http://purl.obolibrary.org/obo/HP_0001626",
+    "abnormality of the respiratory system": "http://purl.obolibrary.org/obo/HP_0002086",
+    "phenotypic abnormality": "http://purl.obolibrary.org/obo/HP_0000118",
+    "growth abnormality": "http://purl.obolibrary.org/obo/HP_0001507",
+    "abnormality of the eye": "http://purl.obolibrary.org/obo/HP_0000478",
+    "abnormality of the ear": "http://purl.obolibrary.org/obo/HP_0000598",
+    "abnormality of head or neck": "http://purl.obolibrary.org/obo/HP_0000152",
+    "abnormality of the integument": "http://purl.obolibrary.org/obo/HP_0001574",
+    "abnormality of the nervous system": "http://purl.obolibrary.org/obo/HP_0000707",
+    "abnormality of the breast": "http://purl.obolibrary.org/obo/HP_0000769",
+    "abnormality of prenatal development": "http://purl.obolibrary.org/obo/HP_0001197"
+  },
+  "synonym_to_id": {
+    "diabetes": [
+      "http://snomed.info/id/73211009",
+      "http://purl.obolibrary.org/obo/HP_0000819"
+    ],
+    "dm": [
+      "http://snomed.info/id/73211009"
+    ],
+    "type 2 diabetes": [
+      "http://snomed.info/id/44054006"
+    ],
+    "niddm": [
+      "http://snomed.info/id/44054006"
+    ],
+    "type 1 diabetes": [
+      "http://snomed.info/id/46635009"
+    ],
+    "iddm": [
+      "http://snomed.info/id/46635009"
+    ],
+    "hypertension": [
+      "http://snomed.info/id/38341003"
+    ],
+    "high blood pressure": [
+      "http://snomed.info/id/38341003",
+      "http://purl.obolibrary.org/obo/HP_0000822"
+    ],
+    "primary hypertension": [
+      "http://snomed.info/id/397598008"
+    ],
+    "cancer": [
+      "http://snomed.info/id/363346000",
+      "http://purl.obolibrary.org/obo/HP_0002664"
+    ],
+    "malignancy": [
+      "http://snomed.info/id/363346000"
+    ],
+    "breast cancer": [
+      "http://snomed.info/id/254837009"
+    ],
+    "lung cancer": [
+      "http://snomed.info/id/93761005"
+    ],
+    "ckd": [
+      "http://snomed.info/id/413839001"
+    ],
+    "chronic renal disease": [
+      "http://snomed.info/id/413839001"
+    ],
+    "mi": [
+      "http://snomed.info/id/22298006"
+    ],
+    "heart attack": [
+      "http://snomed.info/id/22298006"
+    ],
+    "cvd": [
+      "http://snomed.info/id/49601007"
+    ],
+    "heart disease": [
+      "http://snomed.info/id/49601007"
+    ],
+    "anaemia": [
+      "http://snomed.info/id/271737000"
+    ],
+    "bronchial asthma": [
+      "http://snomed.info/id/195967001"
+    ],
+    "underactive thyroid": [
+      "http://snomed.info/id/40930008"
+    ],
+    "overactive thyroid": [
+      "http://snomed.info/id/34486009"
+    ],
+    "acute confusion": [
+      "http://snomed.info/id/2776000"
+    ],
+    "metformin hydrochloride": [
+      "http://purl.bioontology.org/ontology/RXNORM/6809"
+    ],
+    "metformin 500mg": [
+      "http://purl.bioontology.org/ontology/RXNORM/253182"
+    ],
+    "metformin 850mg": [
+      "http://purl.bioontology.org/ontology/RXNORM/860975"
+    ],
+    "acetylsalicylic acid": [
+      "http://purl.bioontology.org/ontology/RXNORM/1551"
+    ],
+    "asa": [
+      "http://purl.bioontology.org/ontology/RXNORM/1551"
+    ],
+    "baby aspirin": [
+      "http://purl.bioontology.org/ontology/RXNORM/318272"
+    ],
+    "tenormin": [
+      "http://purl.bioontology.org/ontology/RXNORM/1998"
+    ],
+    "atenolol 50mg": [
+      "http://purl.bioontology.org/ontology/RXNORM/197361"
+    ],
+    "prinivil": [
+      "http://purl.bioontology.org/ontology/RXNORM/29046"
+    ],
+    "zestril": [
+      "http://purl.bioontology.org/ontology/RXNORM/29046"
+    ],
+    "lisinopril 10mg": [
+      "http://purl.bioontology.org/ontology/RXNORM/314077"
+    ],
+    "zocor": [
+      "http://purl.bioontology.org/ontology/RXNORM/2670"
+    ],
+    "simvastatin 20mg": [
+      "http://purl.bioontology.org/ontology/RXNORM/312961"
+    ],
+    "synthroid": [
+      "http://purl.bioontology.org/ontology/RXNORM/4493"
+    ],
+    "levoxyl": [
+      "http://purl.bioontology.org/ontology/RXNORM/4493"
+    ],
+    "levothyroxine 50mcg": [
+      "http://purl.bioontology.org/ontology/RXNORM/966245"
+    ],
+    "lasix": [
+      "http://purl.bioontology.org/ontology/RXNORM/2551"
+    ],
+    "furosemide 40mg": [
+      "http://purl.bioontology.org/ontology/RXNORM/310429"
+    ],
+    "tumor": [
+      "http://purl.obolibrary.org/obo/HP_0002664"
+    ],
+    "cva": [
+      "http://purl.obolibrary.org/obo/HP_0001297"
+    ],
+    "heart problem": [
+      "http://purl.obolibrary.org/obo/HP_0001626"
+    ],
+    "breathing problem": [
+      "http://purl.obolibrary.org/obo/HP_0002086"
+    ],
+    "abnormal phenotype": [
+      "http://purl.obolibrary.org/obo/HP_0000118"
+    ],
+    "growth problem": [
+      "http://purl.obolibrary.org/obo/HP_0001507"
+    ],
+    "eye problem": [
+      "http://purl.obolibrary.org/obo/HP_0000478"
+    ],
+    "ear problem": [
+      "http://purl.obolibrary.org/obo/HP_0000598"
+    ],
+    "head/neck problem": [
+      "http://purl.obolibrary.org/obo/HP_0000152"
+    ],
+    "skin problem": [
+      "http://purl.obolibrary.org/obo/HP_0001574"
+    ],
+    "neurological problem": [
+      "http://purl.obolibrary.org/obo/HP_0000707"
+    ],
+    "breast problem": [
+      "http://purl.obolibrary.org/obo/HP_0000769"
+    ],
+    "prenatal problem": [
+      "http://purl.obolibrary.org/obo/HP_0001197"
+    ]
+  },
+  "ontology_stats": {
+    "SNOMED_CT": {
+      "entity_count": 16,
+      "sample_data": true
+    },
+    "RXNORM": {
+      "entity_count": 15,
+      "sample_data": true
+    },
+    "HPO": {
+      "entity_count": 15,
+      "sample_data": true
+    }
+  }
+}

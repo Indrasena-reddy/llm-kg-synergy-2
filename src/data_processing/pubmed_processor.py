@@ -5,6 +5,7 @@ Handles loading, preprocessing, and structuring of medical literature abstracts
 
 import json
 import re
+import sys
 import xml.etree.ElementTree as ET
 from collections import defaultdict
 from dataclasses import dataclass
@@ -15,8 +16,13 @@ import pandas as pd
 import spacy
 from tqdm import tqdm
 
-from ..utils.config import config
-from ..utils.logging_setup import LoggerMixin
+# Add src to path if not already there
+src_path = Path(__file__).parent.parent
+if str(src_path) not in sys.path:
+    sys.path.insert(0, str(src_path))
+
+from utils.config import config
+from utils.logging_setup import LoggerMixin
 
 
 @dataclass

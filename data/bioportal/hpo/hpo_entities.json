@@ -1,0 +1,224 @@
+[
+  {
+    "id": "http://purl.obolibrary.org/obo/HP_0000819",
+    "prefLabel": "Diabetes mellitus",
+    "synonyms": [
+      "diabetes"
+    ],
+    "definition": "Diabetes mellitus",
+    "parents": [],
+    "children": [
+      "http://purl.obolibrary.org/obo/HP_0000822"
+    ],
+    "ontology": "HPO"
+  },
+  {
+    "id": "http://purl.obolibrary.org/obo/HP_0000822",
+    "prefLabel": "Hypertension",
+    "synonyms": [
+      "high blood pressure"
+    ],
+    "definition": "High blood pressure",
+    "parents": [
+      "http://purl.obolibrary.org/obo/HP_0000819"
+    ],
+    "children": [
+      "http://purl.obolibrary.org/obo/HP_0002664"
+    ],
+    "ontology": "HPO"
+  },
+  {
+    "id": "http://purl.obolibrary.org/obo/HP_0002664",
+    "prefLabel": "Neoplasm",
+    "synonyms": [
+      "tumor",
+      "cancer"
+    ],
+    "definition": "An abnormal mass of tissue",
+    "parents": [
+      "http://purl.obolibrary.org/obo/HP_0000822"
+    ],
+    "children": [
+      "http://purl.obolibrary.org/obo/HP_0001297"
+    ],
+    "ontology": "HPO"
+  },
+  {
+    "id": "http://purl.obolibrary.org/obo/HP_0001297",
+    "prefLabel": "Stroke",
+    "synonyms": [
+      "CVA"
+    ],
+    "definition": "Cerebrovascular accident",
+    "parents": [
+      "http://purl.obolibrary.org/obo/HP_0002664"
+    ],
+    "children": [
+      "http://purl.obolibrary.org/obo/HP_0001626"
+    ],
+    "ontology": "HPO"
+  },
+  {
+    "id": "http://purl.obolibrary.org/obo/HP_0001626",
+    "prefLabel": "Abnormality of the cardiovascular system",
+    "synonyms": [
+      "heart problem"
+    ],
+    "definition": "Cardiovascular abnormality",
+    "parents": [
+      "http://purl.obolibrary.org/obo/HP_0001297"
+    ],
+    "children": [
+      "http://purl.obolibrary.org/obo/HP_0002086"
+    ],
+    "ontology": "HPO"
+  },
+  {
+    "id": "http://purl.obolibrary.org/obo/HP_0002086",
+    "prefLabel": "Abnormality of the respiratory system",
+    "synonyms": [
+      "breathing problem"
+    ],
+    "definition": "Respiratory abnormality",
+    "parents": [
+      "http://purl.obolibrary.org/obo/HP_0001626"
+    ],
+    "children": [
+      "http://purl.obolibrary.org/obo/HP_0000118"
+    ],
+    "ontology": "HPO"
+  },
+  {
+    "id": "http://purl.obolibrary.org/obo/HP_0000118",
+    "prefLabel": "Phenotypic abnormality",
+    "synonyms": [
+      "abnormal phenotype"
+    ],
+    "definition": "A phenotypic abnormality",
+    "parents": [
+      "http://purl.obolibrary.org/obo/HP_0002086"
+    ],
+    "children": [
+      "http://purl.obolibrary.org/obo/HP_0001507"
+    ],
+    "ontology": "HPO"
+  },
+  {
+    "id": "http://purl.obolibrary.org/obo/HP_0001507",
+    "prefLabel": "Growth abnormality",
+    "synonyms": [
+      "growth problem"
+    ],
+    "definition": "Abnormal growth",
+    "parents": [
+      "http://purl.obolibrary.org/obo/HP_0000118"
+    ],
+    "children": [
+      "http://purl.obolibrary.org/obo/HP_0000478"
+    ],
+    "ontology": "HPO"
+  },
+  {
+    "id": "http://purl.obolibrary.org/obo/HP_0000478",
+    "prefLabel": "Abnormality of the eye",
+    "synonyms": [
+      "eye problem"
+    ],
+    "definition": "Eye abnormality",
+    "parents": [
+      "http://purl.obolibrary.org/obo/HP_0001507"
+    ],
+    "children": [
+      "http://purl.obolibrary.org/obo/HP_0000598"
+    ],
+    "ontology": "HPO"
+  },
+  {
+    "id": "http://purl.obolibrary.org/obo/HP_0000598",
+    "prefLabel": "Abnormality of the ear",
+    "synonyms": [
+      "ear problem"
+    ],
+    "definition": "Ear abnormality",
+    "parents": [
+      "http://purl.obolibrary.org/obo/HP_0000478"
+    ],
+    "children": [
+      "http://purl.obolibrary.org/obo/HP_0000152"
+    ],
+    "ontology": "HPO"
+  },
+  {
+    "id": "http://purl.obolibrary.org/obo/HP_0000152",
+    "prefLabel": "Abnormality of head or neck",
+    "synonyms": [
+      "head/neck problem"
+    ],
+    "definition": "Head or neck abnormality",
+    "parents": [
+      "http://purl.obolibrary.org/obo/HP_0000598"
+    ],
+    "children": [
+      "http://purl.obolibrary.org/obo/HP_0001574"
+    ],
+    "ontology": "HPO"
+  },
+  {
+    "id": "http://purl.obolibrary.org/obo/HP_0001574",
+    "prefLabel": "Abnormality of the integument",
+    "synonyms": [
+      "skin problem"
+    ],
+    "definition": "Skin abnormality",
+    "parents": [
+      "http://purl.obolibrary.org/obo/HP_0000152"
+    ],
+    "children": [
+      "http://purl.obolibrary.org/obo/HP_0000707"
+    ],
+    "ontology": "HPO"
+  },
+  {
+    "id": "http://purl.obolibrary.org/obo/HP_0000707",
+    "prefLabel": "Abnormality of the nervous system",
+    "synonyms": [
+      "neurological problem"
+    ],
+    "definition": "Nervous system abnormality",
+    "parents": [
+      "http://purl.obolibrary.org/obo/HP_0001574"
+    ],
+    "children": [
+      "http://purl.obolibrary.org/obo/HP_0000769"
+    ],
+    "ontology": "HPO"
+  },
+  {
+    "id": "http://purl.obolibrary.org/obo/HP_0000769",
+    "prefLabel": "Abnormality of the breast",
+    "synonyms": [
+      "breast problem"
+    ],
+    "definition": "Breast abnormality",
+    "parents": [
+      "http://purl.obolibrary.org/obo/HP_0000707"
+    ],
+    "children": [
+      "http://purl.obolibrary.org/obo/HP_0001197"
+    ],
+    "ontology": "HPO"
+  },
+  {
+    "id": "http://purl.obolibrary.org/obo/HP_0001197",
+    "prefLabel": "Abnormality of prenatal development",
+    "synonyms": [
+      "prenatal problem"
+    ],
+    "definition": "Prenatal abnormality",
+    "parents": [
+      "http://purl.obolibrary.org/obo/HP_0000769"
+    ],
+    "children": [],
+    "ontology": "HPO"
+  }
+]

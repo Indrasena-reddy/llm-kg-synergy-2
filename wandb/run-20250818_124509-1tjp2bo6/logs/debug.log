@@ -1,0 +1,15 @@
+2025-08-18 12:45:09,219 INFO    MainThread:8468 [wandb_setup.py:_flush():80] Current SDK version is 0.21.1
+2025-08-18 12:45:09,219 INFO    MainThread:8468 [wandb_setup.py:_flush():80] Configure stats pid to 8468
+2025-08-18 12:45:09,220 INFO    MainThread:8468 [wandb_setup.py:_flush():80] Loading settings from C:\Users\indra\.config\wandb\settings
+2025-08-18 12:45:09,220 INFO    MainThread:8468 [wandb_setup.py:_flush():80] Loading settings from C:\Users\indra\Desktop\thesis\wandb\settings
+2025-08-18 12:45:09,220 INFO    MainThread:8468 [wandb_setup.py:_flush():80] Loading settings from environment variables
+2025-08-18 12:45:09,220 INFO    MainThread:8468 [wandb_init.py:setup_run_log_directory():703] Logging user logs to C:\Users\indra\Desktop\thesis\wandb\run-20250818_124509-1tjp2bo6\logs\debug.log
+2025-08-18 12:45:09,227 INFO    MainThread:8468 [wandb_init.py:setup_run_log_directory():704] Logging internal logs to C:\Users\indra\Desktop\thesis\wandb\run-20250818_124509-1tjp2bo6\logs\debug-internal.log
+2025-08-18 12:45:09,227 INFO    MainThread:8468 [wandb_init.py:init():830] calling init triggers
+2025-08-18 12:45:09,227 INFO    MainThread:8468 [wandb_init.py:init():835] wandb.init called with sweep_config: {}
+config: {'enabled': True, 'project': 'medical-kg-llm-fusion', 'entity': 'your_username', 'api_key': 'your_wandb_key_here', '_wandb': {}}
+2025-08-18 12:45:09,228 INFO    MainThread:8468 [wandb_init.py:init():871] starting backend
+2025-08-18 12:45:10,386 INFO    MainThread:8468 [wandb_init.py:init():874] sending inform_init request
+2025-08-18 12:45:10,460 INFO    MainThread:8468 [wandb_init.py:init():882] backend started and connected
+2025-08-18 12:45:10,462 INFO    MainThread:8468 [wandb_init.py:init():953] updated telemetry
+2025-08-18 12:45:10,463 INFO    MainThread:8468 [wandb_init.py:init():977] communicating run to backend with 90.0 second timeout

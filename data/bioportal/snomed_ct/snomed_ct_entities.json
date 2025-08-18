@@ -1,0 +1,246 @@
+[
+  {
+    "id": "http://snomed.info/id/73211009",
+    "prefLabel": "Diabetes mellitus",
+    "synonyms": [
+      "diabetes",
+      "DM"
+    ],
+    "definition": "A group of metabolic disorders characterized by high blood sugar",
+    "parents": [],
+    "children": [
+      "http://snomed.info/id/44054006"
+    ],
+    "ontology": "SNOMED_CT"
+  },
+  {
+    "id": "http://snomed.info/id/44054006",
+    "prefLabel": "Type 2 diabetes mellitus",
+    "synonyms": [
+      "type 2 diabetes",
+      "NIDDM"
+    ],
+    "definition": "Non-insulin-dependent diabetes mellitus",
+    "parents": [
+      "http://snomed.info/id/73211009"
+    ],
+    "children": [
+      "http://snomed.info/id/46635009"
+    ],
+    "ontology": "SNOMED_CT"
+  },
+  {
+    "id": "http://snomed.info/id/46635009",
+    "prefLabel": "Type 1 diabetes mellitus",
+    "synonyms": [
+      "type 1 diabetes",
+      "IDDM"
+    ],
+    "definition": "Insulin-dependent diabetes mellitus",
+    "parents": [
+      "http://snomed.info/id/44054006"
+    ],
+    "children": [
+      "http://snomed.info/id/38341003"
+    ],
+    "ontology": "SNOMED_CT"
+  },
+  {
+    "id": "http://snomed.info/id/38341003",
+    "prefLabel": "Hypertensive disorder",
+    "synonyms": [
+      "hypertension",
+      "high blood pressure"
+    ],
+    "definition": "Persistent high arterial blood pressure",
+    "parents": [
+      "http://snomed.info/id/46635009"
+    ],
+    "children": [
+      "http://snomed.info/id/397598008"
+    ],
+    "ontology": "SNOMED_CT"
+  },
+  {
+    "id": "http://snomed.info/id/397598008",
+    "prefLabel": "Essential hypertension",
+    "synonyms": [
+      "primary hypertension"
+    ],
+    "definition": "Primary hypertension with no known cause",
+    "parents": [
+      "http://snomed.info/id/38341003"
+    ],
+    "children": [
+      "http://snomed.info/id/363346000"
+    ],
+    "ontology": "SNOMED_CT"
+  },
+  {
+    "id": "http://snomed.info/id/363346000",
+    "prefLabel": "Malignant neoplastic disease",
+    "synonyms": [
+      "cancer",
+      "malignancy"
+    ],
+    "definition": "Cancer or malignant tumor",
+    "parents": [
+      "http://snomed.info/id/397598008"
+    ],
+    "children": [
+      "http://snomed.info/id/254837009"
+    ],
+    "ontology": "SNOMED_CT"
+  },
+  {
+    "id": "http://snomed.info/id/254837009",
+    "prefLabel": "Breast carcinoma",
+    "synonyms": [
+      "breast cancer"
+    ],
+    "definition": "Malignant neoplasm of breast",
+    "parents": [
+      "http://snomed.info/id/363346000"
+    ],
+    "children": [
+      "http://snomed.info/id/93761005"
+    ],
+    "ontology": "SNOMED_CT"
+  },
+  {
+    "id": "http://snomed.info/id/93761005",
+    "prefLabel": "Primary malignant neoplasm of lung",
+    "synonyms": [
+      "lung cancer"
+    ],
+    "definition": "Lung cancer",
+    "parents": [
+      "http://snomed.info/id/254837009"
+    ],
+    "children": [
+      "http://snomed.info/id/413839001"
+    ],
+    "ontology": "SNOMED_CT"
+  },
+  {
+    "id": "http://snomed.info/id/413839001",
+    "prefLabel": "Chronic kidney disease",
+    "synonyms": [
+      "CKD",
+      "chronic renal disease"
+    ],
+    "definition": "Progressive loss of kidney function",
+    "parents": [
+      "http://snomed.info/id/93761005"
+    ],
+    "children": [
+      "http://snomed.info/id/22298006"
+    ],
+    "ontology": "SNOMED_CT"
+  },
+  {
+    "id": "http://snomed.info/id/22298006",
+    "prefLabel": "Myocardial infarction",
+    "synonyms": [
+      "MI",
+      "heart attack"
+    ],
+    "definition": "Heart attack",
+    "parents": [
+      "http://snomed.info/id/413839001"
+    ],
+    "children": [
+      "http://snomed.info/id/49601007"
+    ],
+    "ontology": "SNOMED_CT"
+  },
+  {
+    "id": "http://snomed.info/id/49601007",
+    "prefLabel": "Disorder of cardiovascular system",
+    "synonyms": [
+      "CVD",
+      "heart disease"
+    ],
+    "definition": "Cardiovascular disease",
+    "parents": [
+      "http://snomed.info/id/22298006"
+    ],
+    "children": [
+      "http://snomed.info/id/271737000"
+    ],
+    "ontology": "SNOMED_CT"
+  },
+  {
+    "id": "http://snomed.info/id/271737000",
+    "prefLabel": "Anemia",
+    "synonyms": [
+      "anaemia"
+    ],
+    "definition": "Deficiency of red blood cells",
+    "parents": [
+      "http://snomed.info/id/49601007"
+    ],
+    "children": [
+      "http://snomed.info/id/195967001"
+    ],
+    "ontology": "SNOMED_CT"
+  },
+  {
+    "id": "http://snomed.info/id/195967001",
+    "prefLabel": "Asthma",
+    "synonyms": [
+      "bronchial asthma"
+    ],
+    "definition": "Chronic respiratory condition",
+    "parents": [
+      "http://snomed.info/id/271737000"
+    ],
+    "children": [
+      "http://snomed.info/id/40930008"
+    ],
+    "ontology": "SNOMED_CT"
+  },
+  {
+    "id": "http://snomed.info/id/40930008",
+    "prefLabel": "Hypothyroidism",
+    "synonyms": [
+      "underactive thyroid"
+    ],
+    "definition": "Underactive thyroid",
+    "parents": [
+      "http://snomed.info/id/195967001"
+    ],
+    "children": [
+      "http://snomed.info/id/34486009"
+    ],
+    "ontology": "SNOMED_CT"
+  },
+  {
+    "id": "http://snomed.info/id/34486009",
+    "prefLabel": "Hyperthyroidism",
+    "synonyms": [
+      "overactive thyroid"
+    ],
+    "definition": "Overactive thyroid",
+    "parents": [
+      "http://snomed.info/id/40930008"
+    ],
+    "children": [
+      "http://snomed.info/id/2776000"
+    ],
+    "ontology": "SNOMED_CT"
+  },
+  {
+    "id": "http://snomed.info/id/2776000",
+    "prefLabel": "Delirium",
+    "synonyms": [
+      "acute confusion"
+    ],
+    "definition": "Acute confusional state",
+    "parents": [
+      "http://snomed.info/id/34486009"
+    ],
+    "children": [],
+    "ontology": "SNOMED_CT"
+  }
+]
